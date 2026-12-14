@@ -530,6 +530,15 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
 .shop-card a.tel:hover{background:var(--terra-dark);transform:translateY(-2px)}
 .shop-card a.tel::before{content:"";width:9px;height:9px;border-radius:50%;background:#ffd9c7;box-shadow:0 0 0 3px rgba(255,217,199,.35)}
 @media(max-width:960px){.price-card.featured{transform:none}}
+
+/* --- remove smudgy corner illustrations; CTA as designed band --- */
+.editorial-intro::before,.reveal::before,.timeline-sec::before,.flow::before,.reserve-sec::before,.diagnosis-sec::before,.home-option::before{display:none}
+.section-cta{max-width:880px;margin:48px auto 0;padding:36px 40px;background:linear-gradient(135deg,#fff4ec,#fde9db);border:1px solid rgba(184,91,63,.22);border-radius:28px;box-shadow:var(--shadow-soft);position:relative;overflow:hidden}
+.section-cta::before{content:"";position:absolute;left:-46px;top:-46px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,rgba(205,160,109,.35),transparent 70%)}
+.section-cta::after{content:"";position:absolute;right:-40px;bottom:-52px;width:140px;height:140px;border-radius:50%;background:radial-gradient(circle,rgba(184,91,63,.22),transparent 70%)}
+.section-cta span{font-size:1.12rem;position:relative;z-index:1}
+.section-cta .btn{position:relative;z-index:1;min-height:58px;padding:0 34px;font-size:1rem;box-shadow:0 14px 30px rgba(184,91,63,.3)}
+@media(max-width:720px){.section-cta{padding:30px 22px;margin-left:4%;margin-right:4%}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
