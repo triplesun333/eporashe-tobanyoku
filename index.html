@@ -539,6 +539,17 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
 .section-cta span{font-size:1.12rem;position:relative;z-index:1}
 .section-cta .btn{position:relative;z-index:1;min-height:58px;padding:0 34px;font-size:1rem;box-shadow:0 14px 30px rgba(184,91,63,.3)}
 @media(max-width:720px){.section-cta{padding:30px 22px;margin-left:4%;margin-right:4%}}
+
+/* --- shop actions: tel + net reservation --- */
+.shop-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.tel-btn{display:inline-flex;align-items:center;gap:9px;background:var(--terra);color:#fff;font-weight:800;font-size:.98rem;letter-spacing:.04em;padding:12px 22px;border-radius:999px;box-shadow:0 12px 26px rgba(184,91,63,.28);transition:.2s}
+.tel-btn:hover{background:var(--terra-dark);transform:translateY(-2px)}
+.tel-btn::before{content:"";width:9px;height:9px;border-radius:50%;background:#ffd9c7;box-shadow:0 0 0 3px rgba(255,217,199,.35)}
+.net-btn{display:inline-flex;align-items:center;gap:9px;background:#fff;color:var(--terra-dark);font-weight:800;font-size:.98rem;padding:12px 22px;border-radius:999px;border:1.5px solid rgba(184,91,63,.45);transition:.2s}
+.net-btn:hover{background:#fff2eb;transform:translateY(-2px)}
+.net-btn::after{content:"";width:8px;height:8px;border-right:2px solid var(--terra);border-top:2px solid var(--terra);transform:rotate(45deg)}
+.phone-card .shop-actions{margin-top:14px}
+@media(max-width:720px){.shop-actions{flex-direction:column}.tel-btn,.net-btn{justify-content:center}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -937,8 +948,8 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
           <dt>アクセス</dt><dd>都営大江戸線 新宿西口駅 D5出口より徒歩1分</dd>
           <dt>営業時間</dt><dd>12:00〜20:00</dd>
           <dt>定休日</dt><dd>毎週木曜日・年末年始</dd>
-          <dt>電話</dt><dd><a class="tel" href="tel:0333422202">03-3342-2202</a></dd>
         </dl>
+        <div class="shop-actions"><a class="tel-btn" href="tel:0333422202">電話する 03-3342-2202</a><a class="net-btn" href="https://page.line.me/vgp0404g" target="_blank" rel="noopener">LINEでネット予約</a></div>
       </div>
       <div class="shop-card">
         <div class="area">Ginza</div>
@@ -947,8 +958,8 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
           <dt>住所</dt><dd>〒104-0061 東京都中央区銀座1-6-13 106GINZA BLDG 6F</dd>
           <dt>アクセス</dt><dd>東京メトロ有楽町線 銀座一丁目駅 5番出口より徒歩1分</dd>
           <dt>営業時間</dt><dd>月〜金 12:00〜20:00／土・日・祝 11:00〜19:00</dd>
-          <dt>電話</dt><dd><a class="tel" href="tel:0335728850">03-3572-8850</a></dd>
         </dl>
+        <div class="shop-actions"><a class="tel-btn" href="tel:0335728850">電話する 03-3572-8850</a><a class="net-btn" href="https://beauty.hotpepper.jp/kr/slnH000311756/" target="_blank" rel="noopener">ホットペッパーでネット予約</a></div>
       </div>
       <div class="shop-card">
         <div class="area">Osaka</div>
@@ -958,8 +969,8 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
           <dt>アクセス</dt><dd>御堂筋線 心斎橋駅 3番出口より徒歩3分</dd>
           <dt>営業時間</dt><dd>12:00〜20:00（エステ13:00〜／最終受付19:00）</dd>
           <dt>定休日</dt><dd>毎週木曜日・年末年始</dd>
-          <dt>電話</dt><dd><a class="tel" href="tel:0662244840">06-6224-4840</a></dd>
         </dl>
+        <div class="shop-actions"><a class="tel-btn" href="tel:0662244840">電話する 06-6224-4840</a><a class="net-btn" href="https://beauty.hotpepper.jp/kr/slnH000320642/" target="_blank" rel="noopener">ホットペッパーでネット予約</a></div>
       </div>
       <div class="shop-card">
         <div class="area">Kyoto</div>
@@ -968,8 +979,8 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
           <dt>住所</dt><dd>〒600-8042 京都市下京区麸屋町通綾小路下る俵屋町296 アイカーサ麸屋町101</dd>
           <dt>営業時間</dt><dd>12:00〜20:00</dd>
           <dt>定休日</dt><dd>なし（年末年始を除く）</dd>
-          <dt>電話</dt><dd><a class="tel" href="tel:0753524066">075-352-4066</a></dd>
         </dl>
+        <div class="shop-actions"><a class="tel-btn" href="tel:0753524066">電話する 075-352-4066</a><a class="net-btn" href="https://beauty.hotpepper.jp/kr/slnH000334598/" target="_blank" rel="noopener">ホットペッパーでネット予約</a></div>
       </div>
     </div>
     <div class="shops-note">
@@ -1004,7 +1015,7 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
     <div class="reserve-head">
       <p class="kicker">Reservation</p>
       <h2 class="title">ご予約の方法</h2>
-      <p class="lead">初回体験のご予約は、受けたい店舗へのお電話で承っています。<br>まずは気軽に、希望の日時をお伝えください。</p>
+      <p class="lead">初回体験のご予約は、受けたい店舗へのお電話、またはネット予約で承っています。<br>まずは気軽に、希望の日時をお伝えください。</p>
     </div>
     <div class="reserve-steps">
       <div class="reserve-step">
@@ -1014,8 +1025,8 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       </div>
       <div class="reserve-step">
         <span class="n">02</span>
-        <h3>お電話で予約する</h3>
-        <p>店舗へお電話のうえ、「陶板浴の初回体験」と希望の日時をお伝えください。持ち物など気になることも、そのときに確認できます。</p>
+        <h3>お電話・ネットで予約する</h3>
+        <p>店舗へのお電話、またはホットペッパービューティー（新宿店はLINE）からネット予約ができます。「陶板浴の初回体験」と希望の日時をお伝えください。</p>
       </div>
       <div class="reserve-step">
         <span class="n">03</span>
@@ -1024,10 +1035,10 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       </div>
     </div>
     <div class="reserve-phones">
-      <a class="phone-card" href="tel:0333422202"><span class="area">Shinjuku</span><span class="name">トリプルサンショップ 新宿店</span><span class="tel">03-3342-2202</span></a>
-      <a class="phone-card" href="tel:0335728850"><span class="area">Ginza</span><span class="name">27コスメ 銀座店</span><span class="tel">03-3572-8850</span></a>
-      <a class="phone-card" href="tel:0662244840"><span class="area">Osaka</span><span class="name">トリプルサンショップ 大阪店</span><span class="tel">06-6224-4840</span></a>
-      <a class="phone-card" href="tel:0753524066"><span class="area">Kyoto</span><span class="name">トリプルサンショップ 京都店</span><span class="tel">075-352-4066</span></a>
+      <div class="phone-card"><span class="area">Shinjuku</span><span class="name">トリプルサンショップ 新宿店</span><div class="shop-actions"><a class="tel-btn" href="tel:0333422202">電話する 03-3342-2202</a><a class="net-btn" href="https://page.line.me/vgp0404g" target="_blank" rel="noopener">LINEでネット予約</a></div></div>
+      <div class="phone-card"><span class="area">Ginza</span><span class="name">27コスメ 銀座店</span><div class="shop-actions"><a class="tel-btn" href="tel:0335728850">電話する 03-3572-8850</a><a class="net-btn" href="https://beauty.hotpepper.jp/kr/slnH000311756/" target="_blank" rel="noopener">ホットペッパーでネット予約</a></div></div>
+      <div class="phone-card"><span class="area">Osaka</span><span class="name">トリプルサンショップ 大阪店</span><div class="shop-actions"><a class="tel-btn" href="tel:0662244840">電話する 06-6224-4840</a><a class="net-btn" href="https://beauty.hotpepper.jp/kr/slnH000320642/" target="_blank" rel="noopener">ホットペッパーでネット予約</a></div></div>
+      <div class="phone-card"><span class="area">Kyoto</span><span class="name">トリプルサンショップ 京都店</span><div class="shop-actions"><a class="tel-btn" href="tel:0753524066">電話する 075-352-4066</a><a class="net-btn" href="https://beauty.hotpepper.jp/kr/slnH000334598/" target="_blank" rel="noopener">ホットペッパーでネット予約</a></div></div>
     </div>
     <div class="reserve-actions">
       <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/pages/guide" target="_blank" rel="noopener">公式サイトで店舗案内を見る</a>
