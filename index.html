@@ -141,7 +141,7 @@ h1,h2,h3,.quiet-quote{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhe
    var(--paper);
 }
 .reveal-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;box-shadow:var(--shadow);background:#fff}
-.reveal-photo{min-height:640px;background:url("assets/treatment.webp") center/cover no-repeat}
+.reveal-photo{min-height:640px;background:url("assets/tea_window.webp") center/cover no-repeat}
 .reveal-copy{padding:clamp(48px,7vw,95px);display:flex;flex-direction:column;justify-content:center}
 .reveal-copy .title{font-size:clamp(2.3rem,4.7vw,4.1rem)}
 .fact-lines{margin-top:30px;border-top:1px solid var(--line)}
@@ -185,7 +185,7 @@ h1,h2,h3,.quiet-quote{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhe
 
 .occasions{background:var(--ivory2)}
 .occasions-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:stretch}
-.occasions-photo{min-height:650px;background:url("assets/rest_scene_portrait.webp") center/cover;border-radius:0 120px 0 0;box-shadow:var(--shadow)}
+.occasions-photo{min-height:650px;background:url("assets/cozy_socks.webp") center/cover;border-radius:0 120px 0 0;box-shadow:var(--shadow)}
 .occasions-list{display:flex;flex-direction:column;justify-content:center}
 .oc-row{padding:20px 0;border-bottom:1px solid var(--line)}
 .oc-row:first-of-type{border-top:1px solid var(--line)}
@@ -262,7 +262,7 @@ h1,h2,h3,.quiet-quote{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhe
 
 .final-cta{
   position:relative;min-height:760px;display:grid;align-items:end;overflow:hidden;color:#fff;
-  background:linear-gradient(180deg,rgba(38,23,17,.12),rgba(38,23,17,.55) 55%,rgba(38,23,17,.88)),url("assets/close_scene_portrait.webp") center 30%/cover no-repeat;
+  background:linear-gradient(180deg,rgba(38,23,17,.12),rgba(38,23,17,.55) 55%,rgba(38,23,17,.88)),url("assets/night_relax.webp") center 40%/cover no-repeat;
 }
 .final-box{width:min(980px,92%);margin:0 auto 72px;text-align:center}
 .final-box h2{font-size:clamp(2.5rem,5.5vw,4.9rem);line-height:1.35}
@@ -365,6 +365,122 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
 .shop-card a.tel{color:var(--terra-dark);font-weight:700}
 .shops-note{margin-top:22px;text-align:center}
 @media(max-width:960px){.price-grid{grid-template-columns:1fr}.shop-grid{grid-template-columns:1fr}}
+
+/* --- design enrichment: illustrations & decoration --- */
+.kicker{display:inline-flex;align-items:center;gap:12px}
+.kicker::before{content:"";width:34px;height:1px;background:linear-gradient(90deg,transparent,var(--terra))}
+.kicker::after{content:"";width:7px;height:7px;border-radius:50% 0 50% 50%;background:var(--gold);transform:rotate(45deg)}
+.title .accent{background:linear-gradient(transparent 62%,rgba(205,160,109,.35) 62%);padding:0 .08em}
+.rule{width:64px;height:3px;border-radius:99px;background:linear-gradient(90deg,var(--terra),var(--gold))}
+
+.hero{background:linear-gradient(90deg,rgba(255,250,245,.94) 0%,rgba(255,250,245,.88) 42%,rgba(255,250,245,.55) 62%,rgba(255,250,245,.15) 100%),url("assets/illus_botanical.webp") left top/min(880px,86vw) auto no-repeat,var(--ivory)}
+
+.editorial-intro::before{content:"";position:absolute;right:-40px;top:-30px;width:min(560px,70vw);aspect-ratio:1.6;background:url("assets/illus_botanical.webp") left top/cover no-repeat;transform:scaleX(-1);opacity:.85;pointer-events:none}
+.editorial-intro .wrap{position:relative;z-index:1}
+.photo-frame::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid rgba(184,91,63,.35);border-radius:2px 90px 2px 2px;pointer-events:none}
+.micro-row span{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:#fff2eb;border:1px solid rgba(184,91,63,.2);font-size:.95rem}
+
+.season-story::after{content:"";position:absolute;left:0;right:0;bottom:0;height:120px;background:url("assets/illus_wave.webp") center bottom/100% auto no-repeat;opacity:.5;pointer-events:none}
+.season-story .copy{position:relative;z-index:1}
+
+.reveal{position:relative;overflow:hidden}
+.reveal::before{content:"";position:absolute;left:-60px;bottom:-40px;width:min(520px,64vw);aspect-ratio:1.6;background:url("assets/illus_botanical.webp") left top/cover no-repeat;transform:rotate(180deg);opacity:.7;pointer-events:none}
+.reveal .wrap{position:relative;z-index:1}
+.reveal-grid{border-radius:28px;overflow:hidden}
+.fact-line b{display:inline-flex;align-items:center;gap:8px}
+.fact-line b::before{content:"";width:8px;height:8px;border-radius:50% 0 50% 50%;background:var(--terra);transform:rotate(45deg);flex:none}
+
+.quiet::before{background:url("assets/illus_wave.webp") center bottom/cover no-repeat;opacity:.55}
+.quiet .wrap{border:1px solid rgba(205,160,109,.35)}
+
+.questions{position:relative;overflow:hidden;background:var(--ivory2) url("assets/illus_wave.webp") center bottom/100% auto no-repeat}
+.questions .wrap{position:relative;z-index:1}
+.accordion{border-top:none;display:grid;gap:14px}
+.qa{border:1px solid var(--line);border-radius:20px;background:rgba(255,253,249,.94);box-shadow:var(--shadow-soft);padding:0 26px}
+.qa button{padding:24px 0}
+.qa .qnum{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:#fff2eb;border:1px solid rgba(184,91,63,.2)}
+.answer-inner{padding:0 50px 26px 74px}
+
+.timeline-sec{position:relative;overflow:hidden;background:#fff}
+.timeline-sec::before{content:"";position:absolute;right:-70px;bottom:-50px;width:min(540px,66vw);aspect-ratio:1.6;background:url("assets/illus_botanical.webp") left top/cover no-repeat;transform:scaleX(-1) rotate(180deg);opacity:.65;pointer-events:none}
+.timeline-sec .wrap{position:relative;z-index:1}
+.time-item{background:var(--paper);border:1px solid var(--line);border-radius:26px;padding:8px 22px 26px;box-shadow:var(--shadow-soft)}
+
+.occasions{position:relative;overflow:hidden;background:var(--ivory2) url("assets/illus_wave.webp") center bottom/100% auto no-repeat}
+.occasions .wrap{position:relative;z-index:1}
+.occasions-photo{position:relative}
+.oc-row .when{display:inline-flex;align-items:center;gap:10px}
+.oc-row .when::before{content:"";width:9px;height:9px;border-radius:50% 0 50% 50%;background:var(--gold);transform:rotate(45deg)}
+
+.diagnosis-sec::before{background:url("assets/illus_botanical.webp") left top/cover no-repeat;opacity:.5;transform:scaleX(-1)}
+.qpanel{border-radius:26px}
+.result{box-shadow:var(--shadow-soft)}
+
+.space-sec{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 8%,rgba(205,160,109,.22),transparent 34%),radial-gradient(circle at 8% 92%,rgba(184,91,63,.2),transparent 36%),#2f211b}
+.space-sec .wrap{position:relative;z-index:1}
+.gallery > div,.gallery-side > div{border-radius:22px;box-shadow:0 24px 55px rgba(0,0,0,.35)}
+
+.compare-sec{position:relative;overflow:hidden;background:var(--paper) url("assets/illus_wave.webp") center bottom/100% auto no-repeat}
+.compare-sec .wrap{position:relative;z-index:1}
+.compare-table{border-top:none;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow-soft);overflow:hidden}
+.compare-row.head{background:linear-gradient(90deg,#fbf3ed,#f7e8dc)}
+.compare-row .focus{background:linear-gradient(180deg,#fff0e6,#ffe7d6);font-weight:700}
+.compare-row:last-child{border-bottom:none}
+
+.flow{position:relative;overflow:hidden;background:var(--ivory2)}
+.flow::before{content:"";position:absolute;right:-60px;top:-40px;width:min(520px,64vw);aspect-ratio:1.6;background:url("assets/illus_botanical.webp") left top/cover no-repeat;transform:scaleX(-1);opacity:.6;pointer-events:none}
+.flow .wrap{position:relative;z-index:1}
+.flow-photo::after{content:"";position:absolute;inset:18px 18px -18px -18px;border:1px solid rgba(184,91,63,.35);border-radius:70px 3px 3px 3px;pointer-events:none}
+.step .n{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid rgba(184,91,63,.3);box-shadow:var(--shadow-soft)}
+
+.shops-sec{position:relative;overflow:hidden;background:#fff url("assets/illus_wave.webp") center bottom/100% auto no-repeat}
+.shops-sec .wrap{position:relative;z-index:1}
+.price-card,.shop-card{box-shadow:var(--shadow-soft);border-top:3px solid var(--sand);transition:transform .22s ease,box-shadow .22s ease}
+.price-card:hover,.shop-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.price-card.featured{border-top-color:var(--terra)}
+.shop-card{border-top-color:var(--gold)}
+
+.home-option::before{background:url("assets/illus_botanical.webp") left top/min(760px,90vw) auto no-repeat;opacity:.8}
+.home-card{border:1px solid rgba(205,160,109,.4)}
+
+.final-cta::before{content:"";position:absolute;left:0;right:0;top:0;height:130px;background:url("assets/illus_wave.webp") center top/100% auto no-repeat;transform:rotate(180deg);opacity:.45;pointer-events:none}
+.final-box{position:relative;z-index:1}
+
+@media(max-width:720px){
+ .qa{padding:0 18px}
+ .answer-inner{padding:0 4px 22px 56px}
+ .time-item{padding:4px 18px 20px}
+ .editorial-intro::before,.reveal::before,.timeline-sec::before,.flow::before{opacity:.45}
+}
+
+/* --- reserve section / section CTA / to-top --- */
+.section-cta{margin-top:52px;display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;text-align:center}
+.section-cta span{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:#59473d}
+.section:has(.section-cta){padding-bottom:78px}
+.reserve-sec{position:relative;overflow:hidden;background:var(--ivory2) url("assets/illus_wave.webp") center bottom/100% auto no-repeat}
+.reserve-sec::before{content:"";position:absolute;right:-60px;top:-40px;width:min(520px,64vw);aspect-ratio:1.6;background:url("assets/illus_botanical.webp") left top/cover no-repeat;transform:scaleX(-1);opacity:.65;pointer-events:none}
+.reserve-sec .wrap{position:relative;z-index:1}
+.reserve-head{text-align:center;max-width:760px;margin:0 auto 44px}
+.reserve-head .kicker{justify-content:center}
+.reserve-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.reserve-step{background:rgba(255,253,249,.95);border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:24px;padding:30px 26px;box-shadow:var(--shadow-soft)}
+.reserve-step .n{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:#fff2eb;border:1px solid rgba(184,91,63,.3);font-family:"Times New Roman",serif;font-style:italic;color:var(--terra)}
+.reserve-step h3{font-size:1.25rem;margin:16px 0 8px}
+.reserve-step p{margin:0;color:#67584f;font-size:.94rem}
+.reserve-step a{color:var(--terra-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.reserve-phones{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+.phone-card{display:flex;flex-direction:column;gap:2px;background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px 28px;box-shadow:var(--shadow-soft);transition:transform .22s ease,box-shadow .22s ease}
+.phone-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.phone-card .area{font-size:.74rem;letter-spacing:.2em;color:var(--terra);font-weight:800;text-transform:uppercase}
+.phone-card .name{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:1.08rem}
+.phone-card .tel{font-family:"Times New Roman",serif;font-size:1.7rem;color:var(--terra-dark);letter-spacing:.04em}
+.reserve-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:34px}
+.to-top{position:fixed;right:22px;bottom:22px;z-index:90;width:64px;height:64px;border-radius:50%;background:rgba(255,250,245,.94);border:1px solid rgba(184,91,63,.35);box-shadow:0 14px 34px rgba(57,35,26,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;color:var(--terra-dark);opacity:0;pointer-events:none;transform:translateY(12px);transition:.28s ease}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top-arrow{width:11px;height:11px;border-left:2px solid var(--terra);border-top:2px solid var(--terra);transform:rotate(45deg);margin-top:5px}
+.to-top-text{font-size:.6rem;letter-spacing:.22em;font-weight:800}
+@media(max-width:960px){.reserve-steps{grid-template-columns:1fr}.reserve-phones{grid-template-columns:1fr}}
+@media(max-width:720px){.to-top{right:14px;bottom:96px;width:56px;height:56px}.section-cta{flex-direction:column;gap:12px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -394,7 +510,7 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
 </header>
 
 <main id="top">
-<section class="hero">
+<section class="hero" id="top">
   <div class="hero-copy">
     <div class="kicker">A quiet warming ritual for winter</div>
     <h1><span class="smallline">冷たい季節に、</span>あたたかい<br>私時間を。</h1>
@@ -430,7 +546,9 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       <div class="caption">冬の身体には、温まって休む時間を。</div>
     </div>
   </div>
-</section>
+
+    <div class="wrap section-cta"><span>気になったら、まずは初回体験から。</span><a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a></div>
+  </section>
 
 <section class="season-story">
   <div class="copy">
@@ -469,7 +587,9 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       </div>
     </div>
   </div>
-</section>
+
+    <div class="wrap section-cta"><span>気になったら、まずは初回体験から。</span><a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a></div>
+  </section>
 
 <section class="section quiet">
   <div class="wrap">
@@ -520,7 +640,9 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       <a class="btn btn-soft" href="#check">通い方をチェックする</a>
     </div>
   </div>
-</section>
+
+    <div class="wrap section-cta"><span>気になったら、まずは初回体験から。</span><a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a></div>
+  </section>
 
 <section class="section timeline-sec">
   <div class="wrap">
@@ -552,7 +674,9 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
     </div>
     <p class="mini" style="text-align:center;margin-top:30px">※過ごし方や利用時間は体調・店舗のご案内に合わせ、無理のない範囲でお楽しみください。</p>
   </div>
-</section>
+
+    <div class="wrap section-cta"><span>気になったら、まずは初回体験から。</span><a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a></div>
+  </section>
 
 <section class="section occasions">
   <div class="wrap">
@@ -568,7 +692,9 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       </div>
     </div>
   </div>
-</section>
+
+    <div class="wrap section-cta"><span>気になったら、まずは初回体験から。</span><a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a></div>
+  </section>
 
 <section class="section diagnosis-sec" id="check">
   <div class="wrap diag-shell">
@@ -649,7 +775,7 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       <div class="next" id="resultNext"></div>
       <div class="hero-actions" style="margin-top:22px">
         <a class="btn btn-primary" href="#shops">料金と店舗を見る</a>
-        <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/pages/guide" target="_blank" rel="noopener">初回体験を予約する</a>
+        <a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a>
       </div>
     </div>
   </div>
@@ -688,12 +814,14 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       </div>
     </div>
   </div>
-</section>
+
+    <div class="wrap section-cta"><span>気になったら、まずは初回体験から。</span><a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a></div>
+  </section>
 
 <section class="section flow">
   <div class="wrap">
     <div class="flow-grid">
-      <div class="flow-photo"><img src="assets/room_portrait.webp" alt="陶板浴を受ける女性のイメージ" loading="lazy" width="1122" height="1402"></div>
+      <div class="flow-photo"><img src="assets/salon_reception.webp" alt="サロンの受付と待合スペース" loading="lazy"></div>
       <div>
         <div class="kicker">Your first visit</div>
         <h2 class="title">はじめてでも、<br>思ったより気軽です。</h2>
@@ -709,7 +837,9 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       </div>
     </div>
   </div>
-</section>
+
+    <div class="wrap section-cta"><span>気になったら、まずは初回体験から。</span><a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a></div>
+  </section>
 
 
 <section class="section shops-sec" id="shops">
@@ -784,7 +914,9 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/pages/guide" target="_blank" rel="noopener">公式サイトで店舗案内を見る</a>
     </div>
   </div>
-</section>
+
+    <div class="wrap section-cta"><span>気になったら、まずは初回体験から。</span><a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a></div>
+  </section>
 
 <section class="section home-option">
   <div class="wrap">
@@ -804,7 +936,45 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
   </div>
 </section>
 
-<section class="final-cta" id="reserve">
+
+<section class="section reserve-sec" id="reserve">
+  <div class="wrap">
+    <div class="reserve-head">
+      <p class="kicker">Reservation</p>
+      <h2 class="title">ご予約の方法</h2>
+      <p class="lead">初回体験のご予約は、受けたい店舗へのお電話で承っています。<br>まずは気軽に、希望の日時をお伝えください。</p>
+    </div>
+    <div class="reserve-steps">
+      <div class="reserve-step">
+        <span class="n">01</span>
+        <h3>店舗を選ぶ</h3>
+        <p>新宿・銀座・大阪・京都の4店舗から、通いやすい店舗をお選びください。料金と店舗の詳しい案内は<a href="#shops">こちら</a>。</p>
+      </div>
+      <div class="reserve-step">
+        <span class="n">02</span>
+        <h3>お電話で予約する</h3>
+        <p>店舗へお電話のうえ、「陶板浴の初回体験」と希望の日時をお伝えください。持ち物など気になることも、そのときに確認できます。</p>
+      </div>
+      <div class="reserve-step">
+        <span class="n">03</span>
+        <h3>当日、店舗へ</h3>
+        <p>予約時間に店舗へお越しください。あとは横になって、静かに温まるだけです。</p>
+      </div>
+    </div>
+    <div class="reserve-phones">
+      <a class="phone-card" href="tel:0333422202"><span class="area">Shinjuku</span><span class="name">トリプルサンショップ 新宿店</span><span class="tel">03-3342-2202</span></a>
+      <a class="phone-card" href="tel:0335728850"><span class="area">Ginza</span><span class="name">27コスメ 銀座店</span><span class="tel">03-3572-8850</span></a>
+      <a class="phone-card" href="tel:0662244840"><span class="area">Osaka</span><span class="name">トリプルサンショップ 大阪店</span><span class="tel">06-6224-4840</span></a>
+      <a class="phone-card" href="tel:0753524066"><span class="area">Kyoto</span><span class="name">トリプルサンショップ 京都店</span><span class="tel">075-352-4066</span></a>
+    </div>
+    <div class="reserve-actions">
+      <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/pages/guide" target="_blank" rel="noopener">公式サイトで店舗案内を見る</a>
+      <a class="btn btn-soft" href="#shops">料金・店舗をもう一度見る</a>
+    </div>
+    <p class="mini shops-note">※料金・メニュー・営業時間は店舗により異なる場合があります。最新情報は各店舗へご確認ください。</p>
+  </div>
+</section>
+<section class="final-cta" id="final">
   <div class="final-box">
     <div class="kicker" style="color:#efc3ae">Warmth for the coldest days</div>
     <h2>冬の身体に、<br>温まる時間を。</h2>
@@ -813,7 +983,7 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       まずは初回体験で、「何もしないで温まる」心地よさを確かめてみませんか。
     </p>
     <div class="final-actions">
-      <a class="btn btn-primary" href="https://www.triplesun.co.jp/shop/pages/guide" target="_blank" rel="noopener" data-link="reserve">初回体験を予約する</a>
+      <a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a>
       <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/pages/guide" target="_blank" rel="noopener" data-link="consult">通い方を相談する</a>
       <a class="btn btn-soft" href="#shops" data-link="shops">店舗を見る</a>
       <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/products/ec_4638" target="_blank" rel="noopener" data-link="home">自宅導入を相談する</a>
@@ -830,6 +1000,7 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
   </div>
 </footer>
 
+<a class="to-top" href="#top" aria-label="トップに戻る"><span class="to-top-arrow"></span><span class="to-top-text">TOP</span></a>
 <div class="mobile-bar">
   <a class="check" href="#check">通い方チェック</a>
   <a class="reserve" href="#reserve">初回体験へ</a>
@@ -981,6 +1152,16 @@ document.getElementById('resetBtn').addEventListener('click', () => {
     entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
   }, {threshold: .12});
   targets.forEach(el => io.observe(el));
+})();
+</script>
+
+<script>
+(function(){
+  var btn=document.querySelector('.to-top');
+  if(!btn) return;
+  function onScroll(){ btn.classList.toggle('show', window.scrollY>600); }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
 })();
 </script>
 </body>
