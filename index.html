@@ -3,7 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="EPORASHE 陶板浴。寒くなる前の今から、頑張らなくていい温活を。陶板浴を知らない方にも、過ごし方・魅力・通い方を分かりやすくご紹介します。">
+<meta name="description" content="EPORASHE 陶板浴。寒さでこわばる冬の身体に、頑張らなくていい温活を。約40℃の陶板に横になるだけ、完全個室・着替え不要。過ごし方・料金・店舗・通い方を分かりやすくご紹介します。">
+<link rel="canonical" href="https://triplesun333.github.io/eporashe-tobanyoku/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="EPORASHE">
+<meta property="og:title" content="EPORASHE 陶板浴｜頑張らなくていい温活。">
+<meta property="og:description" content="約40℃の陶板に、ただ横になる。完全個室・着替え不要のやさしい温活。冬の身体に、何もしない時間を。">
+<meta property="og:url" content="https://triplesun333.github.io/eporashe-tobanyoku/">
+<meta property="og:image" content="https://triplesun333.github.io/eporashe-tobanyoku/assets/hero_wide.webp">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/hero_wide.webp">
 <meta name="theme-color" content="#fffaf5">
 <title>EPORASHE 陶板浴｜頑張らなくていい温活。</title>
 <style>
@@ -73,13 +83,13 @@ button{font:inherit}
 .hero{
   min-height:100svh;position:relative;display:grid;align-items:center;overflow:hidden;
   background:
-    linear-gradient(90deg,rgba(255,250,245,.97) 0%,rgba(255,250,245,.93) 40%,rgba(255,250,245,.72) 56%,rgba(255,250,245,.22) 100%),
+    linear-gradient(90deg,rgba(255,250,245,.98) 0%,rgba(255,250,245,.95) 42%,rgba(255,250,245,.78) 58%,rgba(255,250,245,.25) 100%),
     url("assets/botanical_bg.webp") center/cover;
 }
 .hero::after{
   content:"";position:absolute;right:-6vw;bottom:-3vh;width:min(61vw,940px);aspect-ratio:1.45;
   border-radius:52% 0 0 0/38% 0 0 0;
-  background:url("assets/rest_close.webp") center 30%/cover no-repeat;
+  background:url("assets/hero_wide.webp") center/cover no-repeat;
   box-shadow:-28px -20px 70px rgba(86,49,31,.12);
 }
 .hero::before{
@@ -88,7 +98,8 @@ button{font:inherit}
 .hero-copy{position:relative;z-index:3;width:min(660px,88%);margin-left:max(5vw,calc((100vw - 1180px)/2));padding:130px 0 150px}
 .hero h1{font-size:clamp(3.2rem,7vw,6.25rem);line-height:1.08;margin:18px 0 24px}
 .hero h1 .smallline{display:block;font-size:.52em;margin-bottom:.18em}
-.hero .intro{max-width:580px;font-size:clamp(1.02rem,1.8vw,1.2rem);color:#53443a}
+.hero .intro{max-width:560px;font-size:clamp(1.02rem,1.8vw,1.2rem);color:#53443a;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,h3,.quiet-quote{text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
 .btn{
   min-height:52px;padding:0 22px;border-radius:999px;border:1px solid transparent;
@@ -117,7 +128,7 @@ button{font:inherit}
   position:relative;min-height:690px;display:grid;align-items:center;
   background:
     linear-gradient(90deg,rgba(40,25,18,.76),rgba(40,25,18,.24)),
-    url("assets/autumn_intro.webp") center/cover no-repeat;color:white;
+    url("assets/bed_detail.webp") center/cover no-repeat;color:white;
 }
 .season-story .copy{max-width:650px;margin-left:max(5vw,calc((100vw - 1180px)/2));padding:95px 0}
 .season-story .title{font-size:clamp(2.5rem,5.3vw,4.6rem)}
@@ -141,7 +152,7 @@ button{font:inherit}
 .quiet::before{
   content:"";position:absolute;inset:0;background:url("assets/botanical_bg.webp") center/cover;opacity:.34
 }
-.quiet .wrap{position:relative;z-index:2}
+.quiet .wrap{position:relative;z-index:2;background:rgba(255,253,249,.72);backdrop-filter:blur(6px);border-radius:36px;padding:64px 6vw;box-shadow:var(--shadow-soft)}
 .quiet-quote{font-size:clamp(2.1rem,5.2vw,4.4rem);line-height:1.48;margin:0 auto;max-width:980px}
 .quiet p{max-width:690px;margin:30px auto 0;color:#67564c}
 
@@ -174,7 +185,7 @@ button{font:inherit}
 
 .occasions{background:var(--ivory2)}
 .occasions-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:stretch}
-.occasions-photo{min-height:650px;background:url("assets/salon_detail.webp") center/cover;border-radius:0 120px 0 0;box-shadow:var(--shadow)}
+.occasions-photo{min-height:650px;background:url("assets/rest_scene_portrait.webp") center/cover;border-radius:0 120px 0 0;box-shadow:var(--shadow)}
 .occasions-list{display:flex;flex-direction:column;justify-content:center}
 .oc-row{padding:20px 0;border-bottom:1px solid var(--line)}
 .oc-row:first-of-type{border-top:1px solid var(--line)}
@@ -215,10 +226,10 @@ button{font:inherit}
 .space-sec{background:#2f211b;color:#fff;padding:110px 0}
 .space-sec .lead{color:#e7dcd5}
 .gallery{display:grid;grid-template-columns:1.25fr .75fr;gap:16px;margin-top:38px}
-.gallery-main{min-height:650px;background:url("assets/treatment.webp") center/cover}
+.gallery-main{min-height:650px;background:url("assets/hero_room_wide.webp") center/cover}
 .gallery-side{display:grid;grid-template-rows:1fr 1fr;gap:16px}
-.gallery-a{background:url("assets/room_wide.webp") center/cover}
-.gallery-b{background:url("assets/salon_detail.webp") center/cover}
+.gallery-a{background:url("assets/experience_portrait.webp") center/cover}
+.gallery-b{background:url("assets/room_empty_portrait.webp") center/cover}
 .gallery > div,.gallery-side > div{border-radius:3px;overflow:hidden}
 
 .compare-sec{background:var(--paper)}
@@ -251,13 +262,14 @@ button{font:inherit}
 
 .final-cta{
   position:relative;min-height:760px;display:grid;align-items:end;overflow:hidden;color:#fff;
-  background:linear-gradient(180deg,rgba(38,23,17,.05),rgba(38,23,17,.82)),url("assets/rest_close.webp") center 35%/cover no-repeat;
+  background:linear-gradient(180deg,rgba(38,23,17,.12),rgba(38,23,17,.55) 55%,rgba(38,23,17,.88)),url("assets/close_scene_portrait.webp") center 30%/cover no-repeat;
 }
 .final-box{width:min(980px,92%);margin:0 auto 72px;text-align:center}
 .final-box h2{font-size:clamp(2.5rem,5.5vw,4.9rem);line-height:1.35}
 .final-box p{color:#f4eae5;max-width:720px;margin:20px auto 0}
 .final-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
 .final-actions .btn-soft{background:rgba(255,255,255,.92)}
+.final-actions .btn-primary{min-height:60px;padding:0 34px;font-size:1.05rem;box-shadow:0 16px 36px rgba(184,91,63,.35)}
 
 footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
 .footer-row{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
@@ -266,7 +278,7 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
 .mobile-bar{display:none}
 
 @media(max-width:960px){
- .navlinks{display:none}
+ .navlinks a:not(.nav-cta){display:none}
  .nav{justify-content:space-between}
  .hero::after{width:72vw;opacity:.9}
  .hero-copy{width:70%}
@@ -328,7 +340,41 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
  .mobile-bar .check{background:#fff;border:1px solid var(--line)}
  .mobile-bar .reserve{background:var(--terra);color:#fff}
 }
+
+/* --- brush-up additions --- */
+.hero-chip{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.85);border:1px solid var(--line);font-size:.86rem;font-weight:700;color:var(--terra-dark)}
+.hero-chip b{font-size:1.02rem}
+.fade-up{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.fade-up.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.fade-up{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.shops-sec{background:#fff}
+.price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:38px}
+.price-card{border:1px solid var(--line);border-radius:24px;padding:30px 26px;background:var(--paper);text-align:center}
+.price-card.featured{background:linear-gradient(160deg,#fff6f0,#fbede4);border-color:rgba(184,91,63,.25);box-shadow:var(--shadow-soft)}
+.price-card .plan{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:1.05rem;color:#59473d}
+.price-card .amount{font-family:"Times New Roman",serif;font-size:2.3rem;color:var(--terra-dark);margin:8px 0 2px}
+.price-card .amount small{font-size:.85rem;color:var(--muted)}
+.price-card p{margin:6px 0 0;font-size:.88rem;color:#6a5b51}
+.shop-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:44px}
+.shop-card{border:1px solid var(--line);border-radius:24px;padding:28px;background:var(--paper)}
+.shop-card h3{font-size:1.3rem;margin:0 0 4px}
+.shop-card .area{font-size:.78rem;letter-spacing:.18em;color:var(--terra);font-weight:800;text-transform:uppercase}
+.shop-card dl{margin:14px 0 0;display:grid;grid-template-columns:64px 1fr;gap:6px 14px;font-size:.9rem}
+.shop-card dt{color:var(--muted)}
+.shop-card dd{margin:0}
+.shop-card a.tel{color:var(--terra-dark);font-weight:700}
+.shops-note{margin-top:22px;text-align:center}
+@media(max-width:960px){.price-grid{grid-template-columns:1fr}.shop-grid{grid-template-columns:1fr}}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"陶板浴は熱くない？サウナが苦手でも大丈夫？","acceptedAnswer":{"@type":"Answer","text":"陶板浴は約40℃前後の心地よい中温です。高温空間で熱さに耐えるというより、やさしい温かさの中でゆったり過ごします。サウナの熱さが得意ではない方にも取り入れやすいスタイルです。"}},
+{"@type":"Question","name":"たくさん汗をかかないと意味がない？","acceptedAnswer":{"@type":"Answer","text":"大量の発汗だけを目的にした温活ではありません。心地よく温まりながら自分を休ませる時間としてお楽しみください。"}},
+{"@type":"Question","name":"服はどうするの？","acceptedAnswer":{"@type":"Answer","text":"着替え不要でご利用いただけます。準備のハードルが低いので、忙しい方でも予定に取り入れやすいのが特徴です。"}},
+{"@type":"Question","name":"どのくらい時間がかかる？","acceptedAnswer":{"@type":"Answer","text":"目安は15〜40分ほど。初めての方は短い時間からでも大丈夫です。"}},
+{"@type":"Question","name":"一人で静かに過ごせる？","acceptedAnswer":{"@type":"Answer","text":"完全個室なので、周りを気にせず自分のペースでお過ごしいただけます。"}}
+]}
+</script>
 </head>
 <body>
 
@@ -341,6 +387,7 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       <a href="#first">はじめての方へ</a>
       <a href="#check">通い方チェック</a>
       <a href="#space">空間</a>
+      <a href="#shops">料金・店舗</a>
       <a class="nav-cta" href="#reserve">初回体験を見る</a>
     </div>
   </nav>
@@ -349,14 +396,15 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
 <main id="top">
 <section class="hero">
   <div class="hero-copy">
-    <div class="kicker">A quiet warming ritual for autumn</div>
-    <h1><span class="smallline">最近、ちゃんと</span>休めていますか？</h1>
+    <div class="kicker">A quiet warming ritual for winter</div>
+    <h1><span class="smallline">冷たい季節に、</span>あたたかい<br>私時間を。</h1>
     <p class="intro">
       仕事、家事、予定。いつも誰かや何かを優先して、
       自分のことはつい後回し。<br>
-      寒くなる前の今だからこそ、身体を温めながら
+      身体が縮こまりがちな寒い冬だからこそ、温まりながら
       <strong>「何もしない時間」</strong>をつくってみませんか。
     </p>
+    <div class="hero-chip">初回体験 30分 <b>1,650円</b>（税込）〜</div>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#why">もう少し読んでみる</a>
       <a class="btn btn-soft" href="#check">通い方をチェック</a>
@@ -369,31 +417,31 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
   <div class="wrap">
     <div>
       <div class="kicker">Maybe this is you</div>
-      <h2 class="big-question serif">今年の夏、<br>こんな毎日では<br>ありませんでしたか？</h2>
+      <h2 class="big-question serif">この冬、<br>こんな毎日では<br>ありませんでしたか？</h2>
       <div class="micro-stories">
-        <div class="micro-row"><span>01</span><div>冷房の効いた部屋で、長い時間を過ごした。</div></div>
-        <div class="micro-row"><span>02</span><div>冷たい飲み物やアイスを選ぶ日が増えた。</div></div>
-        <div class="micro-row"><span>03</span><div>暑くて、湯船よりシャワーで済ませることが多かった。</div></div>
-        <div class="micro-row"><span>04</span><div>忙しくて、休むことまで後回しになっていた。</div></div>
+        <div class="micro-row"><span>01</span><div>手足が冷えて、なかなか温まらない。</div></div>
+        <div class="micro-row"><span>02</span><div>暖房の効いた部屋にいても、足元の冷たさが気になる。</div></div>
+        <div class="micro-row"><span>03</span><div>仕事から帰る頃には、お風呂にゆっくり入る気力も残っていない。</div></div>
+        <div class="micro-row"><span>04</span><div>年末年始の予定に追われて、休むことまで後回しになっている。</div></div>
       </div>
     </div>
     <div class="photo-frame">
-      <img src="assets/autumn_intro.webp" alt="秋のやわらかな光とサロンの空間">
-      <div class="caption">夏から秋へ。生活も、少しずつ切り替える時期。</div>
+      <img src="assets/room_empty_portrait.webp" alt="陶板浴の完全個室。温められた陶板ベッドと落ち着いた空間" loading="lazy" width="1122" height="1402">
+      <div class="caption">冬の身体には、温まって休む時間を。</div>
     </div>
   </div>
 </section>
 
 <section class="season-story">
   <div class="copy">
-    <div class="kicker" style="color:#f3c5b1">Autumn is a turning point</div>
-    <h2 class="title">秋は、<br>“温める生活”へ<br>切り替える季節。</h2>
+    <div class="kicker" style="color:#f3c5b1">Winter is the season to warm up</div>
+    <h2 class="title">冬は、<br>“温める生活”が<br>いちばん似合う季節。</h2>
     <p class="lead">
-      まだ真冬のように寒くはない。だからこそ、今は始めやすい。<br>
-      夏の「冷やす生活」をそのまま冬へ持ち越すのではなく、
+      外は寒く、身体は縮こまりがち。だからこそ、温かさがいつも以上に恋しくなる季節です。<br>
+      冷えを我慢して春を待つのではなく、
       心地よく温まる時間を少しずつ暮らしの中へ。
     </p>
-    <div class="hand">寒くなってから、ではなく。寒くなる前から。</div>
+    <div class="hand">寒さを我慢する冬から、温まって休む冬へ。</div>
   </div>
 </section>
 
@@ -405,7 +453,8 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
         <div class="kicker">And this is TOBAN-YOKU</div>
         <h2 class="title">そんな今だから、<br><span class="accent">陶板浴。</span></h2>
         <p class="lead">
-          温められた陶板の上で、ただ横になる。<br>
+          ただ横になるだけ。それが、陶板浴。<br>
+          温められた陶板の上で、静かに休む。<br>
           激しいことをする必要も、熱さを我慢し続ける必要もありません。
         </p>
         <div class="fact-lines">
@@ -466,6 +515,10 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
         <div class="answer"><div class="answer-inner">完全個室なので、周りを気にせず自分のペースで。話さなくても、頑張らなくても大丈夫。「一人で少し休みたい日」にも選びやすい空間です。</div></div>
       </div>
     </div>
+    <div class="hero-actions" style="justify-content:center;margin-top:36px">
+      <a class="btn btn-primary" href="#shops">料金と店舗を見てみる</a>
+      <a class="btn btn-soft" href="#check">通い方をチェックする</a>
+    </div>
   </div>
 </section>
 
@@ -507,11 +560,11 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       <div class="occasions-photo" role="img" aria-label="女性向けサロンの落ち着いた空間"></div>
       <div class="occasions-list">
         <div class="kicker">When would you go?</div>
-        <h2 class="title">こんな日には、<br>陶板浴。</h2>
-        <div class="oc-row"><div class="when">仕事を頑張った日。</div><p>帰宅してもまだ頭が仕事モード。そんなとき、自分をオフにするきっかけとして。</p></div>
-        <div class="oc-row"><div class="when">予定が詰まった週。</div><p>平日が難しければ休日に。「空いたら休む」ではなく、休む時間を予定に入れて。</p></div>
-        <div class="oc-row"><div class="when">季節が変わる頃。</div><p>夏の冷やす生活から、冬の温める生活へ。暮らしの切り替えのタイミングに。</p></div>
-        <div class="oc-row"><div class="when">なんとなく、一人になりたい日。</div><p>誰かのためではなく、自分のためだけに過ごす静かな時間として。</p></div>
+        <h2 class="title">こんな冬の日には、<br>陶板浴。</h2>
+        <div class="oc-row"><div class="when">冷たい風の中、通勤を頑張った日。</div><p>帰宅してもまだ頭が仕事モード。そんなとき、自分をオフにするきっかけとして。</p></div>
+        <div class="oc-row"><div class="when">年末年始の忙しさから、少し離れたい日。</div><p>「空いたら休む」ではなく、休む時間を先に予定に入れて。</p></div>
+        <div class="oc-row"><div class="when">寒さがこたえる日。</div><p>手足の冷えや、こわばった身体をゆるめたいときに。冬の温活の定番として。</p></div>
+        <div class="oc-row"><div class="when">休日くらいは、自分をいたわりたい日。</div><p>誰かのためではなく、自分のためだけに過ごす静かな時間として。</p></div>
       </div>
     </div>
   </div>
@@ -594,6 +647,10 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       <p id="resultBody"></p>
       <ul id="resultList"></ul>
       <div class="next" id="resultNext"></div>
+      <div class="hero-actions" style="margin-top:22px">
+        <a class="btn btn-primary" href="#shops">料金と店舗を見る</a>
+        <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/pages/guide" target="_blank" rel="noopener">初回体験を予約する</a>
+      </div>
     </div>
   </div>
 </section>
@@ -636,7 +693,7 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
 <section class="section flow">
   <div class="wrap">
     <div class="flow-grid">
-      <div class="flow-photo"><img src="assets/rest_close.webp" alt="陶板浴を受ける女性のイメージ"></div>
+      <div class="flow-photo"><img src="assets/room_portrait.webp" alt="陶板浴を受ける女性のイメージ" loading="lazy" width="1122" height="1402"></div>
       <div>
         <div class="kicker">Your first visit</div>
         <h2 class="title">はじめてでも、<br>思ったより気軽です。</h2>
@@ -654,6 +711,81 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
   </div>
 </section>
 
+
+<section class="section shops-sec" id="shops">
+  <div class="wrap">
+    <div class="kicker">Price &amp; Shops</div>
+    <h2 class="title">料金と、<br>受けられる店舗。</h2>
+    <p class="lead">この冬、自分のためだけに30分を使ってみませんか。着替え不要・完全個室で、予定の合間にも取り入れやすい温活です。</p>
+    <div class="price-grid">
+      <div class="price-card featured">
+        <div class="plan">初回体験（30分）</div>
+        <div class="amount">1,650<small>円（税込）</small></div>
+        <p>はじめての方に。まずは心地よさを確かめる時間として。</p>
+      </div>
+      <div class="price-card">
+        <div class="plan">通常（30分）</div>
+        <div class="amount">2,200<small>円（税込）</small></div>
+        <p>仕事帰りや休日の、自分のための休息に。</p>
+      </div>
+      <div class="price-card">
+        <div class="plan">回数券</div>
+        <div class="amount">8,800<small>円〜（税込）</small></div>
+        <p>5回券 8,800円／10回券 16,500円。続けたい方に。</p>
+      </div>
+    </div>
+    <p class="mini" style="margin-top:14px">※料金・メニューは店舗により異なる場合があります。最新情報は各店舗へご確認ください。</p>
+
+    <div class="shop-grid">
+      <div class="shop-card">
+        <div class="area">Shinjuku</div>
+        <h3>トリプルサンショップ 新宿店</h3>
+        <dl>
+          <dt>住所</dt><dd>〒160-0023 東京都新宿区西新宿7-1-7 新宿ダイカンプラザA館311</dd>
+          <dt>アクセス</dt><dd>都営大江戸線 新宿西口駅 D5出口より徒歩1分</dd>
+          <dt>営業時間</dt><dd>12:00〜20:00</dd>
+          <dt>定休日</dt><dd>毎週木曜日・年末年始</dd>
+          <dt>電話</dt><dd><a class="tel" href="tel:0333422202">03-3342-2202</a></dd>
+        </dl>
+      </div>
+      <div class="shop-card">
+        <div class="area">Ginza</div>
+        <h3>27コスメ銀座</h3>
+        <dl>
+          <dt>住所</dt><dd>〒104-0061 東京都中央区銀座1-6-13 106GINZA BLDG 6F</dd>
+          <dt>アクセス</dt><dd>東京メトロ有楽町線 銀座一丁目駅 5番出口より徒歩1分</dd>
+          <dt>営業時間</dt><dd>月〜金 12:00〜20:00／土・日・祝 11:00〜19:00</dd>
+          <dt>電話</dt><dd><a class="tel" href="tel:0335728850">03-3572-8850</a></dd>
+        </dl>
+      </div>
+      <div class="shop-card">
+        <div class="area">Osaka</div>
+        <h3>トリプルサンショップ 大阪店</h3>
+        <dl>
+          <dt>住所</dt><dd>〒542-0081 大阪市中央区南船場4-6-22 心斎橋MSビル402</dd>
+          <dt>アクセス</dt><dd>御堂筋線 心斎橋駅 3番出口より徒歩3分</dd>
+          <dt>営業時間</dt><dd>12:00〜20:00（エステ13:00〜／最終受付19:00）</dd>
+          <dt>定休日</dt><dd>毎週木曜日・年末年始</dd>
+          <dt>電話</dt><dd><a class="tel" href="tel:0662244840">06-6224-4840</a></dd>
+        </dl>
+      </div>
+      <div class="shop-card">
+        <div class="area">Kyoto</div>
+        <h3>トリプルサンショップ 京都店</h3>
+        <dl>
+          <dt>住所</dt><dd>〒600-8042 京都市下京区麸屋町通綾小路下る俵屋町296 アイカーサ麸屋町101</dd>
+          <dt>営業時間</dt><dd>12:00〜20:00</dd>
+          <dt>定休日</dt><dd>なし（年末年始を除く）</dd>
+          <dt>電話</dt><dd><a class="tel" href="tel:0753524066">075-352-4066</a></dd>
+        </dl>
+      </div>
+    </div>
+    <div class="shops-note">
+      <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/pages/guide" target="_blank" rel="noopener">公式サイトで店舗案内を見る</a>
+    </div>
+  </div>
+</section>
+
 <section class="section home-option">
   <div class="wrap">
     <div>
@@ -667,24 +799,24 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
     <div class="home-card">
       <h3>店舗利用と自宅導入。<br>どちらが暮らしに合う？</h3>
       <p>頻度、生活リズム、使い方によって、合う選択は人それぞれ。まずは店舗で体験したうえで、気になる方はスタッフへご相談ください。</p>
-      <a class="btn btn-soft" href="#reserve">自宅導入について相談する</a>
+      <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/products/ec_4638" target="_blank" rel="noopener">自宅用陶板浴を見る</a>
     </div>
   </div>
 </section>
 
 <section class="final-cta" id="reserve">
   <div class="final-box">
-    <div class="kicker" style="color:#efc3ae">A little earlier than winter</div>
-    <h2>冬支度は、<br>服だけじゃない。</h2>
+    <div class="kicker" style="color:#efc3ae">Warmth for the coldest days</div>
+    <h2>冬の身体に、<br>温まる時間を。</h2>
     <p>
-      寒くなってからではなく、寒くなる前から。<br>
-      今年の秋は、自分を温めて休ませる時間を、少し早めに始めてみませんか。
+      寒い日が続くこの季節、自分を後回しにしない時間を。<br>
+      まずは初回体験で、「何もしないで温まる」心地よさを確かめてみませんか。
     </p>
     <div class="final-actions">
-      <a class="btn btn-primary" href="#" data-link="reserve">初回体験を予約する</a>
-      <a class="btn btn-soft" href="#" data-link="consult">通い方を相談する</a>
-      <a class="btn btn-soft" href="#" data-link="shops">店舗を見る</a>
-      <a class="btn btn-soft" href="#" data-link="home">自宅導入を相談する</a>
+      <a class="btn btn-primary" href="https://www.triplesun.co.jp/shop/pages/guide" target="_blank" rel="noopener" data-link="reserve">初回体験を予約する</a>
+      <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/pages/guide" target="_blank" rel="noopener" data-link="consult">通い方を相談する</a>
+      <a class="btn btn-soft" href="#shops" data-link="shops">店舗を見る</a>
+      <a class="btn btn-soft" href="https://www.triplesun.co.jp/shop/products/ec_4638" target="_blank" rel="noopener" data-link="home">自宅導入を相談する</a>
     </div>
     <p class="mini" style="color:#d9cbc3;margin-top:18px">EPORASHE 陶板浴 / TRIPLESUN</p>
   </div>
@@ -723,20 +855,16 @@ document.querySelectorAll('.qa button').forEach(btn => {
 
 // Placeholder destination URLs — replace here only.
 const LINKS = {
-  reserve: "#",  // 予約ページ
-  consult: "#",  // 問い合わせ / 通い方相談
-  shops: "#",    // 店舗一覧
-  home: "#"      // 自宅導入相談
+  reserve: "https://www.triplesun.co.jp/shop/pages/guide",  // 予約・店舗案内（公式）
+  consult: "https://www.triplesun.co.jp/shop/pages/guide",  // 通い方相談（公式案内・フリーコール）
+  shops: "#shops",                                            // ページ内 料金・店舗
+  home: "https://www.triplesun.co.jp/shop/products/ec_4638" // 自宅用陶板浴 商品ページ
 };
 document.querySelectorAll('[data-link]').forEach(a => {
   const key = a.dataset.link;
-  a.href = LINKS[key] || "#";
-  if (a.href.endsWith('#')) {
-    a.addEventListener('click', e => {
-      e.preventDefault();
-      alert('公開前に「' + a.textContent.trim() + '」のURLを設定してください。');
-    });
-  }
+  const url = LINKS[key] || "#";
+  a.href = url;
+  if (url.startsWith('http')) { a.target = '_blank'; a.rel = 'noopener'; }
 });
 
 // Progress + personalized pace check
@@ -843,6 +971,17 @@ document.getElementById('resetBtn').addEventListener('click', () => {
     resultBox.classList.remove('show');
   },0);
 });
+
+// Scroll fade-in
+(function(){
+  const targets = document.querySelectorAll('.section .wrap > div, .qpanel, .time-item, .oc-row, .step, .price-card, .shop-card, .gallery > div, .final-box');
+  if (!('IntersectionObserver' in window)) return;
+  targets.forEach(el => el.classList.add('fade-up'));
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold: .12});
+  targets.forEach(el => io.observe(el));
+})();
 </script>
 </body>
 </html>
