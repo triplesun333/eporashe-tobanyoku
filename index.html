@@ -481,6 +481,55 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
 .to-top-text{font-size:.6rem;letter-spacing:.22em;font-weight:800}
 @media(max-width:960px){.reserve-steps{grid-template-columns:1fr}.reserve-phones{grid-template-columns:1fr}}
 @media(max-width:720px){.to-top{right:14px;bottom:96px;width:56px;height:56px}.section-cta{flex-direction:column;gap:12px}}
+
+/* --- illustration softening: lighter, faded edges, readable text --- */
+.hero{background:linear-gradient(90deg,rgba(255,250,245,.97) 0%,rgba(255,250,245,.93) 45%,rgba(255,250,245,.68) 65%,rgba(255,250,245,.25) 100%),url("assets/illus_botanical.webp") left top/min(620px,70vw) auto no-repeat,var(--ivory)}
+.editorial-intro::before,.reveal::before,.timeline-sec::before,.flow::before,.reserve-sec::before{opacity:.3;-webkit-mask-image:radial-gradient(closest-side,#000 55%,transparent 100%);mask-image:radial-gradient(closest-side,#000 55%,transparent 100%)}
+.diagnosis-sec::before{width:44vw;opacity:.2;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+.home-option::before{opacity:.32;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent 95%);mask-image:linear-gradient(180deg,#000 40%,transparent 95%)}
+.quiet::before{opacity:.3;-webkit-mask-image:linear-gradient(180deg,transparent,#000 35%,#000 75%,transparent);mask-image:linear-gradient(180deg,transparent,#000 35%,#000 75%,transparent)}
+.season-story::after{opacity:.28;-webkit-mask-image:linear-gradient(180deg,transparent,#000 70%);mask-image:linear-gradient(180deg,transparent,#000 70%)}
+.final-cta::before{opacity:.25;-webkit-mask-image:linear-gradient(180deg,#000 30%,transparent);mask-image:linear-gradient(180deg,#000 30%,transparent)}
+.questions,.occasions,.compare-sec,.shops-sec,.reserve-sec{background-image:none}
+.questions::after,.occasions::after,.compare-sec::after,.shops-sec::after,.reserve-sec::after{content:"";position:absolute;left:0;right:0;bottom:0;height:170px;background:url("assets/illus_wave.webp") center bottom/100% auto no-repeat;opacity:.42;-webkit-mask-image:linear-gradient(180deg,transparent,#000 65%);mask-image:linear-gradient(180deg,transparent,#000 65%);pointer-events:none}
+.questions{background-color:var(--ivory2)}
+.occasions{background-color:var(--ivory2)}
+.compare-sec{background-color:var(--paper)}
+.reserve-sec{background-color:var(--ivory2)}
+
+/* season hand line: serif pill, no tilt */
+.season-story .hand{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;transform:none;font-size:clamp(1.05rem,2.4vw,1.35rem);letter-spacing:.08em;color:#ffe9dc;background:rgba(255,250,245,.14);border:1px solid rgba(255,233,220,.45);border-radius:999px;padding:10px 26px;backdrop-filter:blur(6px);margin-top:30px}
+
+/* --- shops redesign --- */
+.shops-sec{background-color:#fff}
+.shops-points{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.shops-points span{display:inline-flex;align-items:center;gap:8px;background:#fff2eb;border:1px solid rgba(184,91,63,.28);color:var(--terra-dark);font-weight:700;font-size:.9rem;padding:8px 18px;border-radius:999px}
+.shops-points span::before{content:"";width:8px;height:8px;border-radius:50% 0 50% 50%;background:var(--terra);transform:rotate(45deg)}
+.shops-sub{display:flex;align-items:center;gap:16px;font-size:1.45rem;margin:52px 0 6px}
+.shops-sub::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--sand),transparent)}
+.shops-sub span{font-size:.85rem;color:var(--terra);font-family:-apple-system,"Hiragino Kaku Gothic ProN",sans-serif;font-weight:800;letter-spacing:.12em}
+.price-grid{align-items:stretch;margin-top:24px}
+.price-card{position:relative;display:flex;flex-direction:column;justify-content:center;padding:38px 26px 34px;background:#fff;border-radius:28px}
+.price-card .plan{font-size:1.12rem}
+.price-card .amount{font-size:2.9rem;line-height:1.15}
+.price-card.featured{background:linear-gradient(155deg,#c96a4a,#a34e33);border:none;color:#fff;box-shadow:0 26px 55px rgba(163,78,51,.32);transform:translateY(-10px)}
+.price-card.featured .plan{color:#ffe9dc}
+.price-card.featured .amount{color:#fff;font-size:3.3rem}
+.price-card.featured .amount small{color:#ffd9c7}
+.price-card.featured p{color:#ffe9dc}
+.price-badge{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:var(--gold);color:#fff;font-weight:800;font-size:.82rem;letter-spacing:.1em;padding:7px 20px;border-radius:999px;box-shadow:0 10px 24px rgba(205,160,109,.45);white-space:nowrap}
+.shop-grid{margin-top:24px}
+.shop-card{position:relative;overflow:hidden;padding:32px 30px 28px;background:#fff;border-radius:28px}
+.shop-card::before{content:"";position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,var(--terra),var(--gold))}
+.shop-card .area{display:inline-block;background:#fff2eb;border:1px solid rgba(184,91,63,.25);padding:4px 14px;border-radius:999px}
+.shop-card h3{font-size:1.42rem;margin:14px 0 6px}
+.shop-card dl{margin-top:18px;gap:10px 16px;font-size:.93rem}
+.shop-card dt{display:flex;align-items:center;gap:7px;color:var(--terra-dark);font-weight:700;white-space:nowrap}
+.shop-card dt::before{content:"";width:7px;height:7px;border-radius:50% 0 50% 50%;background:var(--gold);transform:rotate(45deg);flex:none}
+.shop-card a.tel{display:inline-flex;align-items:center;gap:9px;background:var(--terra);color:#fff;font-weight:800;font-size:1.08rem;letter-spacing:.05em;padding:10px 24px;border-radius:999px;box-shadow:0 12px 26px rgba(184,91,63,.28);transition:.2s}
+.shop-card a.tel:hover{background:var(--terra-dark);transform:translateY(-2px)}
+.shop-card a.tel::before{content:"";width:9px;height:9px;border-radius:50%;background:#ffd9c7;box-shadow:0 0 0 3px rgba(255,217,199,.35)}
+@media(max-width:960px){.price-card.featured{transform:none}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -847,8 +896,11 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
     <div class="kicker">Price &amp; Shops</div>
     <h2 class="title">料金と、<br>受けられる店舗。</h2>
     <p class="lead">この冬、自分のためだけに30分を使ってみませんか。着替え不要・完全個室で、予定の合間にも取り入れやすい温活です。</p>
+    <div class="shops-points"><span>着替え不要</span><span>完全個室</span><span>30分から</span><span>初回体験 1,650円</span></div>
+    <h3 class="shops-sub">料金プラン</h3>
     <div class="price-grid">
       <div class="price-card featured">
+        <span class="price-badge">はじめての方へ</span>
         <div class="plan">初回体験（30分）</div>
         <div class="amount">1,650<small>円（税込）</small></div>
         <p>はじめての方に。まずは心地よさを確かめる時間として。</p>
@@ -861,11 +913,12 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
       <div class="price-card">
         <div class="plan">回数券</div>
         <div class="amount">8,800<small>円〜（税込）</small></div>
-        <p>5回券 8,800円／10回券 16,500円。続けたい方に。</p>
+        <p>5回券 8,800円（1回あたり1,760円）<br>10回券 16,500円（1回あたり1,650円）<br>続けたい方に。</p>
       </div>
     </div>
     <p class="mini" style="margin-top:14px">※料金・メニューは店舗により異なる場合があります。最新情報は各店舗へご確認ください。</p>
 
+    <h3 class="shops-sub">受けられる店舗<span>全国4店舗</span></h3>
     <div class="shop-grid">
       <div class="shop-card">
         <div class="area">Shinjuku</div>
