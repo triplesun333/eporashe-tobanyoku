@@ -746,6 +746,29 @@ footer{padding-right:96px}
  footer{padding-right:76px}
 }
 
+
+/* --- second visual check fixes 2026-12-15 --- */
+h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance}
+.title .accent{padding:0 .02em;background:linear-gradient(transparent 68%,rgba(205,160,109,.32) 68%)}
+.pause-illus{height:auto;aspect-ratio:2.15/1;background:#fbf4ea}
+.pause-illus img{object-fit:cover;object-position:center}
+.compare-illus{height:auto;aspect-ratio:3/1;background:#fbf4ea}
+.compare-illus img{object-fit:contain;object-position:center}
+.home-illus{height:auto;aspect-ratio:1.28/1;background:#fbf4ea}
+.home-illus img{object-fit:cover;object-position:center}
+.section-cta::before,.section-cta::after{display:none}
+.questions::after,.occasions::after,.compare-sec::after,.shops-sec::after,.reserve-sec::after{opacity:.12}
+.final-cta{background-image:linear-gradient(180deg,rgba(38,23,17,.18),rgba(38,23,17,.42) 42%,rgba(38,23,17,.78) 78%,rgba(38,23,17,.9)),url("assets/night_relax.webp")}
+.time-item p{min-height:5.8em}
+.reserve-steps{align-items:stretch}
+.reserve-step{height:100%}
+@media(max-width:720px){
+ .pause-illus{aspect-ratio:1.85/1}
+ .compare-illus{aspect-ratio:2.55/1}
+ .home-illus{aspect-ratio:1.18/1}
+ .time-item p{min-height:0}
+}
+
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -909,7 +932,7 @@ footer{padding-right:96px}
       <strong>自分を後回しにしないための時間</strong>にもなります。
     </p>
     <figure class="illus-banner pause-illus">
-      <img src="assets/illus_pause_tea.webp" alt="お茶とブランケット、伏せたスマートフォンで静かに休む時間を表した水彩イラスト" loading="lazy">
+      <img src="assets/illus_pause_tea_v2.webp" alt="お茶とブランケット、伏せたスマートフォンで静かに休む時間を表した水彩イラスト" loading="lazy">
     </figure>
   </div>
 </section>
@@ -1247,7 +1270,7 @@ footer{padding-right:96px}
     </div>
     <div class="home-card">
       <figure class="illus-card home-illus">
-        <img src="assets/illus_home_reserve.webp" alt="自宅の陶板浴とお茶、カレンダーを描いた水彩イラスト" loading="lazy">
+        <img src="assets/illus_home_reserve_v2.webp" alt="自宅の陶板浴とお茶、カレンダーを描いた水彩イラスト" loading="lazy">
       </figure>
       <h3>店舗利用と自宅導入。<br>どちらが暮らしに合う？</h3>
       <p>頻度、生活リズム、使い方によって、合う選択は人それぞれ。まずは店舗で体験したうえで、気になる方はスタッフへご相談ください。</p>
