@@ -711,6 +711,41 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
  .gallery-main::after,.gallery-a::after,.gallery-b::after{left:12px;bottom:12px}
 }
 
+
+/* --- visual check fixes 2026-12-15 --- */
+.nav{background:rgba(255,250,245,.94)}
+section[id]{scroll-margin-top:92px}
+.hero-copy{background:rgba(255,250,245,.78);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.72);border-radius:34px;padding-left:34px;padding-right:34px;box-shadow:0 24px 60px rgba(66,40,28,.08)}
+.season-story{background-image:linear-gradient(90deg,rgba(40,25,18,.86),rgba(40,25,18,.58) 58%,rgba(40,25,18,.34)),url("assets/bed_detail.webp")}
+.pause-illus{height:225px}
+.pause-illus img{object-position:76% 82%}
+.compare-illus{height:235px}
+.home-illus{height:275px}
+.home-illus img{object-position:24% 55%}
+.price-grid{margin-top:30px}
+.price-card{overflow:visible}
+.price-card::after{right:16px;top:16px;width:82px;height:82px}
+.price-badge{z-index:2}
+.section:has(.section-cta){padding-bottom:56px}
+.section-cta{margin-top:40px}
+.questions::after,.occasions::after,.compare-sec::after,.shops-sec::after,.reserve-sec::after{height:110px;opacity:.24}
+.final-cta::before{opacity:.14}
+.final-box .mini{display:inline-block;background:rgba(37,25,20,.42);padding:5px 14px;border-radius:999px;backdrop-filter:blur(5px)}
+.time-item::after{display:none}
+.qa,.step,.oc-row{position:relative;overflow:hidden;background-image:radial-gradient(circle at 96% 50%,rgba(205,160,109,.13),transparent 24%)}
+.reserve-step a{white-space:nowrap}
+footer{padding-right:96px}
+.to-top{width:56px;height:56px;background:rgba(255,250,245,.96)}
+@media(max-width:720px){
+ .hero-copy{padding-left:24px;padding-right:24px;border-radius:28px}
+ .pause-illus{height:175px}
+ .pause-illus img{object-position:78% 82%}
+ .compare-illus{height:195px}
+ .home-illus{height:235px}
+ .to-top{width:50px;height:50px;right:12px;bottom:94px}
+ footer{padding-right:76px}
+}
+
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -1081,7 +1116,6 @@ footer{background:#251914;color:#d9cbc3;padding:28px 0;font-size:.8rem}
         <p class="lead">どれが一番、ではありません。自分が心地よく続けられるものを選ぶことが大切です。</p>
         <figure class="illus-card compare-illus">
           <img src="assets/illus_compare_warmth.webp" alt="お風呂、陶板浴、サウナの温まり方を比べた水彩イラスト" loading="lazy">
-          <figcaption>お風呂・陶板浴・サウナ、それぞれの温まり方。</figcaption>
         </figure>
       </div>
       <div class="compare-table">
