@@ -769,6 +769,44 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
  .time-item p{min-height:0}
 }
 
+
+/* --- user screenshot fixes 2026-12-15 --- */
+.hero{background:linear-gradient(90deg,rgba(255,250,245,.98) 0%,rgba(255,250,245,.94) 38%,rgba(255,250,245,.62) 58%,rgba(255,250,245,.12) 100%),url("assets/illus_botanical.webp") left top/min(620px,70vw) auto no-repeat,var(--ivory)}
+.hero::after{right:2vw;bottom:5vh;width:min(56vw,920px);aspect-ratio:1.55;background-position:78% center;border-radius:46% 0 0 0/34% 0 0 0}
+.hero-copy{width:min(600px,52vw);background:transparent;backdrop-filter:none;border:0;border-radius:0;box-shadow:none;padding-left:0;padding-right:0}
+.hero .intro{max-width:540px;text-shadow:0 1px 18px rgba(255,250,245,.95),0 0 4px rgba(255,250,245,.95)}
+.charm-illus{height:auto;aspect-ratio:16/9}
+.charm-illus img{object-fit:cover;object-position:center}
+.home-illus{aspect-ratio:4/3}
+.home-illus img{object-fit:cover;object-position:center}
+.reserve-step{display:grid;grid-template-columns:1fr;align-content:start}
+.reserve-illus{width:100%;height:170px;object-fit:cover;object-position:center;border-radius:20px;border:1px solid rgba(184,91,63,.14);margin-bottom:20px;background:#fbf4ea}
+.reserve-step .n{margin-top:0}
+@media(max-width:1100px){
+ .hero-copy{width:min(520px,50vw)}
+ .hero h1{font-size:clamp(3rem,6.2vw,5rem)}
+ .hero::after{width:58vw;right:-2vw}
+}
+@media(max-width:960px){
+ .reserve-step{grid-template-columns:minmax(0,1fr) 220px;column-gap:26px;align-items:center}
+ .reserve-illus{grid-column:2;grid-row:1/4;height:190px;margin:0}
+ .reserve-step .n,.reserve-step h3,.reserve-step p{grid-column:1}
+}
+@media(max-width:720px){
+ .hero{align-items:start;min-height:100svh}
+ .hero-copy{width:90%;padding:76px 0 44vh}
+ .hero::after{left:4vw;right:4vw;bottom:18px;width:92vw;height:38vh;aspect-ratio:auto;border-radius:30px;background-position:72% center;opacity:1;filter:none}
+ .scroll-cue{display:none}
+ .charm-illus{aspect-ratio:4/3}
+ .reserve-step{grid-template-columns:minmax(0,1fr) 132px;column-gap:18px;padding:22px}
+ .reserve-illus{height:150px;border-radius:16px}
+}
+@media(max-width:480px){
+ .reserve-step{grid-template-columns:1fr}
+ .reserve-illus{grid-column:1;grid-row:auto;height:170px;margin-bottom:18px}
+ .reserve-step .n,.reserve-step h3,.reserve-step p{grid-column:1}
+}
+
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -848,7 +886,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
       <p class="lead">「温まるだけなら、家でいい」——その通り、温まるだけなら家で十分です。<br>陶板浴は、温まった陶板タイルに全身を委ねる温浴。家では作れない温まり方と、強制的に休める時間があります。</p>
     </div>
     <figure class="illus-banner charm-illus">
-      <img src="assets/illus_charm_tiles.webp" alt="温かい陶板タイルに横になり、全身が温まる様子の水彩イラスト" loading="lazy">
+      <img src="assets/illus_charm_friendly.webp" alt="陶板タイルに横になってほほえむ女性の水彩イラスト" loading="lazy">
       <figcaption>背中から全身へ、じんわり温まる。</figcaption>
     </figure>
     <div class="charm-grid">
@@ -1270,7 +1308,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
     </div>
     <div class="home-card">
       <figure class="illus-card home-illus">
-        <img src="assets/illus_home_reserve_v2.webp" alt="自宅の陶板浴とお茶、カレンダーを描いた水彩イラスト" loading="lazy">
+        <img src="assets/illus_home_tilebed.webp" alt="木枠と平らな陶板タイルの自宅用陶板浴を描いた水彩イラスト" loading="lazy">
       </figure>
       <h3>店舗利用と自宅導入。<br>どちらが暮らしに合う？</h3>
       <p>頻度、生活リズム、使い方によって、合う選択は人それぞれ。まずは店舗で体験したうえで、気になる方はスタッフへご相談ください。</p>
@@ -1289,16 +1327,19 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
     </div>
     <div class="reserve-steps">
       <div class="reserve-step">
+        <img class="reserve-illus" src="assets/illus_reserve_shop.webp" alt="店舗と地図ピンの水彩イラスト" loading="lazy">
         <span class="n">01</span>
         <h3>店舗を選ぶ</h3>
         <p>新宿・銀座・大阪・京都の4店舗から、通いやすい店舗をお選びください。料金と店舗の詳しい案内は<a href="#shops">こちら</a>。</p>
       </div>
       <div class="reserve-step">
+        <img class="reserve-illus" src="assets/illus_reserve_calendar.webp" alt="カレンダーとスマートフォンの水彩イラスト" loading="lazy">
         <span class="n">02</span>
         <h3>お電話・ネットで予約する</h3>
         <p>店舗へのお電話、またはホットペッパービューティー（新宿店はLINE）からネット予約ができます。「陶板浴の初回体験」と希望の日時をお伝えください。</p>
       </div>
       <div class="reserve-step">
+        <img class="reserve-illus" src="assets/illus_reserve_visit.webp" alt="陶板浴に横になる女性の水彩イラスト" loading="lazy">
         <span class="n">03</span>
         <h3>当日、店舗へ</h3>
         <p>予約時間に店舗へお越しください。あとは横になって、静かに温まるだけです。</p>
