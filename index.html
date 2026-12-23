@@ -978,6 +978,19 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
   .reserve-step{display:block}
   .reserve-illus{height:96px!important;margin-bottom:12px!important}
 }
+
+/* --- desktop hero uses the full width: text left, photo right --- */
+@media(min-width:961px){
+  .hero-copy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:52px;align-items:center;width:min(1180px,88vw);margin:0 auto;padding:110px 0 70px}
+  .hero-copy>.kicker,.hero-copy>h1,.hero-copy>.hero-definition,.hero-copy>.intro,.hero-copy>.hero-chip,.hero-copy>.hero-actions,.hero-copy>.hero-bridge-illus{grid-column:1}
+  .hero-photo{grid-column:2;grid-row:1/8;margin:0;max-width:none;align-self:center}
+  .hero-photo img{height:540px}
+  .hero-bridge-illus{max-width:100%}
+}
+@media(min-width:721px) and (max-width:960px){
+  .hero-copy{width:min(760px,88vw);margin:0 auto}
+  .hero-photo{max-width:760px}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -1059,7 +1072,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
       <p class="lead">「温まるだけなら、家でいい」——その通り、温まるだけなら家で十分です。<br>陶板浴は、温まった陶板タイルに全身を委ねる温浴。家では作れない温まり方と、強制的に休める時間があります。</p>
     </div>
     <figure class="illus-banner charm-illus">
-      <img src="assets/illus_charm_friendly.webp?v=20261223tilebed" alt="陶板タイルに横になってほほえむ女性の水彩イラスト" loading="lazy">
+      <img src="assets/illus_charm_friendly.webp?v=20261223realbed" alt="陶板タイルに横になってほほえむ女性の水彩イラスト" loading="lazy">
       <figcaption>背中から全身へ、じんわり温まる。</figcaption>
     </figure>
     <div class="charm-grid">
@@ -1328,7 +1341,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
         <h2 class="title">お風呂やサウナと、<br>どう違う？</h2>
         <p class="lead">どれが一番、ではありません。自分が心地よく続けられるものを選ぶことが大切です。</p>
         <figure class="illus-card compare-illus">
-          <img src="assets/illus_compare_warmth.webp?v=20261223compare3" alt="陶板浴、お風呂、サウナの温まり方を比べた水彩イラスト" loading="lazy">
+          <img src="assets/illus_compare_warmth.webp?v=20261223realbed" alt="陶板浴、お風呂、サウナの温まり方を比べた水彩イラスト" loading="lazy">
           <figcaption class="compare-illus-labels"><span>陶板浴</span><span>お風呂</span><span>サウナ</span></figcaption>
         </figure>
       </div>
