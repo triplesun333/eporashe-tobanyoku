@@ -883,6 +883,31 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
 .store-price strong{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:1.55rem;color:#6e3d2c}
 .store-price small{font-size:.78rem}
 @media(max-width:640px){.store-tabs{grid-template-columns:repeat(2,1fr)}.store-price{grid-template-columns:1fr}.store-price>div{display:flex;align-items:center;justify-content:space-between;padding:13px 16px}.store-price span{margin:0}}
+
+/* --- hero: say what toban-yoku is immediately --- */
+.hero-definition{max-width:620px;margin:18px 0 20px;padding:15px 18px;background:rgba(255,255,255,.82);border:1px solid rgba(184,91,63,.2);border-left:6px solid var(--terra);border-radius:18px;line-height:1.75;color:#5f4b40}
+.hero-definition strong{color:#6e3d2c}
+@media(max-width:640px){.hero-definition{margin:14px 0 16px;padding:13px 15px;font-size:.96rem}}
+
+/* --- fill hero-to-next-section gap --- */
+.hero{min-height:auto;padding-bottom:42px}
+.hero-bridge-illus{margin:30px 0 0;max-width:760px}
+.hero-bridge-illus img{width:100%;height:auto;display:block;border-radius:28px;box-shadow:var(--shadow-soft)}
+@media(max-width:640px){.hero{padding-bottom:28px}.hero-bridge-illus{margin-top:22px}.hero-bridge-illus img{border-radius:22px}}
+
+/* --- 30-minute timeline: readable labels, compact cards --- */
+.time-item .time{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:1.45rem;font-style:normal;white-space:nowrap}
+.time-item p{min-height:0}
+@media(max-width:720px){
+  .timeline{margin-top:28px}
+  .timeline::before{display:none}
+  .time-grid{gap:12px}
+  .time-item{display:block;padding:20px 22px}
+  .time-dot{display:none}
+  .time-item .time{text-align:left;font-size:1.35rem}
+  .time-item h3{text-align:left;margin:6px 0 8px}
+  .time-item p{text-align:left;margin:0;max-width:none}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -914,21 +939,22 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
 <main id="top">
 <section class="hero" id="top">
   <div class="hero-copy">
-    <div class="kicker">A quiet warming ritual for winter</div>
-    <h1><span class="smallline">冷たい季節に、</span>あたたかい<br>私時間を。</h1>
+    <div class="kicker">陶板浴（とうばんよく）｜服のまま30分</div>
+    <h1><span class="smallline">冷たい季節に、陶板浴で</span>あたたかい<br>私時間を。</h1>
+    <p class="hero-definition"><strong>陶板浴とは、約40℃に温まった陶板タイルに、服のまま横になる温活です。</strong><br>汗だくにならず、静かに全身を温めながら休めます。</p>
     <figure class="hero-photo"><img src="assets/hero_wide.webp?v=2" alt="陶板タイルに横になって休む女性"></figure>
     <p class="intro">
       仕事、家事、予定。いつも誰かや何かを優先して、
       自分のことはつい後回し。<br>
       身体が縮こまりがちな寒い冬だからこそ、温まりながら
-      <strong>「何もしない時間」</strong>をつくってみませんか。<br>
-      陶板浴は、約40℃に温まった陶板タイルに横になるだけ。服のまま、汗だくにならずに、全身ぽかぽか。
+      <strong>「何もしない時間」</strong>をつくってみませんか。
     </p>
     <div class="hero-chip">初回体験 30分 <b>1,650円</b>（税込）〜</div>
     <div class="hero-actions">
       <a class="btn btn-primary" href="#why">もう少し読んでみる</a>
       <a class="btn btn-soft" href="#check">通い方をチェック</a>
     </div>
+    <figure class="hero-bridge-illus"><img src="assets/illus_winter_daily.webp" alt="冬の明るい部屋で靴下をはいて足を温める女性の水彩イラスト" loading="lazy"></figure>
   </div>
   <div class="scroll-cue">SCROLL TO DISCOVER</div>
 </section>
