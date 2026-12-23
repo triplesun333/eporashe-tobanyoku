@@ -908,6 +908,18 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
   .time-item h3{text-align:left;margin:6px 0 8px}
   .time-item p{text-align:left;margin:0;max-width:none}
 }
+
+/* --- comparison illustration fills its frame --- */
+.compare-illus{height:auto;padding:0;overflow:hidden}
+.compare-illus img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.compare-illus-labels{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-weight:700;color:#6e3d2c;padding:10px 0 12px;background:#fffaf5}
+
+/* --- remove meaningless decorative circles --- */
+.price-card::before,.price-card::after{display:none!important}
+
+/* --- store names never break mid-word --- */
+.nowrap{white-space:nowrap}
+.shop-card h3{font-size:clamp(1.45rem,6vw,2rem);line-height:1.45;word-break:keep-all}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -1282,7 +1294,8 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
         <h2 class="title">お風呂やサウナと、<br>どう違う？</h2>
         <p class="lead">どれが一番、ではありません。自分が心地よく続けられるものを選ぶことが大切です。</p>
         <figure class="illus-card compare-illus">
-          <img src="assets/illus_compare_warmth.webp?v=20261223fresh" alt="お風呂、陶板浴、サウナの温まり方を比べた水彩イラスト" loading="lazy">
+          <img src="assets/illus_compare_warmth.webp?v=20261223compare" alt="陶板浴、お風呂、サウナの温まり方を比べた水彩イラスト" loading="lazy">
+          <figcaption class="compare-illus-labels"><span>陶板浴</span><span>お風呂</span><span>サウナ</span></figcaption>
         </figure>
       </div>
       <div class="compare-table">
@@ -1339,7 +1352,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
     <div class="shop-grid">
       <div class="shop-card">
         <div class="area">Shinjuku</div>
-        <h3>トリプルサンショップ 新宿店</h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div><div><span>回数券</span><strong>店舗へ確認</strong></div></div>
+        <h3><span class="nowrap">トリプルサンショップ</span> <span class="nowrap">新宿店</span></h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div><div><span>回数券</span><strong>店舗へ確認</strong></div></div>
         <dl>
           <dt>住所</dt><dd>〒160-0023 東京都新宿区西新宿7-1-7 新宿ダイカンプラザA館311</dd>
           <dt>アクセス</dt><dd>都営大江戸線 新宿西口駅 D5出口より徒歩1分</dd>
@@ -1360,7 +1373,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
       </div>
       <div class="shop-card">
         <div class="area">Osaka</div>
-        <h3>トリプルサンショップ 大阪店</h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div><div><span>回数券</span><strong>店舗へ確認</strong></div></div>
+        <h3><span class="nowrap">トリプルサンショップ</span> <span class="nowrap">大阪店</span></h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div><div><span>回数券</span><strong>店舗へ確認</strong></div></div>
         <dl>
           <dt>住所</dt><dd>〒542-0081 大阪市中央区南船場4-6-22 心斎橋MSビル402</dd>
           <dt>アクセス</dt><dd>御堂筋線 心斎橋駅 3番出口より徒歩3分</dd>
@@ -1371,7 +1384,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
       </div>
       <div class="shop-card">
         <div class="area">Kyoto</div>
-        <h3>トリプルサンショップ 京都店</h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div><div><span>回数券</span><strong>店舗へ確認</strong></div></div>
+        <h3><span class="nowrap">トリプルサンショップ</span> <span class="nowrap">京都店</span></h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div><div><span>回数券</span><strong>店舗へ確認</strong></div></div>
         <dl>
           <dt>住所</dt><dd>〒600-8042 京都市下京区麸屋町通綾小路下る俵屋町296 アイカーサ麸屋町101</dd>
           <dt>営業時間</dt><dd>12:00〜20:00</dd>
