@@ -920,6 +920,10 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
 /* --- store names never break mid-word --- */
 .nowrap{white-space:nowrap}
 .shop-card h3{font-size:clamp(1.45rem,6vw,2rem);line-height:1.45;word-break:keep-all}
+
+/* --- comparison labels: three separate columns --- */
+.compare-illus figcaption.compare-illus-labels{display:grid!important;grid-template-columns:repeat(3,1fr)!important;position:static!important;width:100%;border-radius:0;background:#fffaf5;padding:10px 0 12px}
+.compare-illus figcaption.compare-illus-labels span{display:block;text-align:center}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
