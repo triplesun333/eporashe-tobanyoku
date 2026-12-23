@@ -924,6 +924,14 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
 /* --- comparison labels: three separate columns --- */
 .compare-illus figcaption.compare-illus-labels{display:grid!important;grid-template-columns:repeat(3,1fr)!important;position:static!important;width:100%;border-radius:0;background:#fffaf5;padding:10px 0 12px}
 .compare-illus figcaption.compare-illus-labels span{display:block;text-align:center}
+
+/* --- desktop first view always shows the toban-yoku photo --- */
+@media(min-width:721px){
+  .hero::after{display:none}
+  .hero-photo{display:block;margin:0 0 24px;border-radius:30px;overflow:hidden;box-shadow:0 18px 42px rgba(86,49,31,.16);border:1px solid rgba(184,91,63,.18);max-width:620px}
+  .hero-photo img{display:block;width:100%;height:300px;object-fit:cover;object-position:68% center}
+  .hero-copy{padding-top:110px;padding-bottom:70px}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
