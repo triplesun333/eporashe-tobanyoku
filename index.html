@@ -999,6 +999,11 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
   .reserve-illus{width:100%!important}
   .reserve-step h3,.reserve-step p{word-break:normal;overflow-wrap:break-word}
 }
+
+/* --- small illustrations in winter pain cards --- */
+.micro-row{grid-template-columns:auto minmax(0,1fr) 104px!important;align-items:center}
+.micro-illus{width:104px;height:86px;object-fit:cover;border-radius:18px;justify-self:end}
+@media(max-width:640px){.micro-row{grid-template-columns:auto minmax(0,1fr) 76px!important;column-gap:12px!important}.micro-illus{width:76px;height:72px;border-radius:14px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -1055,10 +1060,10 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
       <div class="kicker">Maybe this is you</div>
       <h2 class="big-question serif">この冬、<br>こんな毎日では<br>ありませんでしたか？</h2>
       <div class="micro-stories">
-        <div class="micro-row"><span>01</span><div>手足が冷えて、なかなか温まらない。</div></div>
-        <div class="micro-row"><span>02</span><div>暖房の効いた部屋にいても、足元の冷たさが気になる。</div></div>
-        <div class="micro-row"><span>03</span><div>仕事から帰る頃には、お風呂にゆっくり入る気力も残っていない。</div></div>
-        <div class="micro-row"><span>04</span><div>年末年始の予定に追われて、休むことまで後回しになっている。</div></div>
+        <div class="micro-row"><span>01</span><div>手足が冷えて、なかなか温まらない。</div><img class="micro-illus" src="assets/pain_cold.webp" alt="冷えた手足と雪の結晶の水彩イラスト" loading="lazy"></div>
+        <div class="micro-row"><span>02</span><div>暖房の効いた部屋にいても、足元の冷たさが気になる。</div><img class="micro-illus" src="assets/pain_feet.webp" alt="ブランケットに包まれた足元の水彩イラスト" loading="lazy"></div>
+        <div class="micro-row"><span>03</span><div>仕事から帰る頃には、お風呂にゆっくり入る気力も残っていない。</div><img class="micro-illus" src="assets/pain_tired.webp" alt="仕事から帰った女性の水彩イラスト" loading="lazy"></div>
+        <div class="micro-row"><span>04</span><div>年末年始の予定に追われて、休むことまで後回しになっている。</div><img class="micro-illus" src="assets/pain_busy.webp" alt="カレンダーのそばで休む女性の水彩イラスト" loading="lazy"></div>
       </div>
     </div>
     <div class="photo-frame">
