@@ -955,6 +955,22 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
 .reserve-sec .section-cta{margin-top:20px!important;padding:24px 30px}
 @media(max-width:820px){.reserve-steps{grid-template-columns:1fr}.reserve-step{display:grid;grid-template-columns:112px 1fr;column-gap:16px;align-items:start}.reserve-illus{grid-column:1;grid-row:1/4;height:96px!important;margin:0!important}.reserve-step .n,.reserve-step h3,.reserve-step p{grid-column:2}}
 @media(max-width:640px){.reserve-sec{padding:38px 0}.reserve-head{padding:24px 20px!important}}
+
+/* --- reviews and first-visit reassurance --- */
+.reviews-sec{padding:58px 0;background:#fffaf5}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.review-card{background:#fff;border:1px solid rgba(184,91,63,.16);border-radius:24px;padding:22px;box-shadow:var(--shadow-soft);display:flex;flex-direction:column;gap:10px}
+.review-card .stars{color:var(--gold);letter-spacing:.12em}
+.review-card p{line-height:1.85;color:#5f4b40;margin:0;flex:1}
+.review-card span{font-size:.82rem;color:#8a7466}
+.review-card a{font-weight:700;color:var(--terra)}
+.review-note{font-size:.85rem;color:#8a7466;margin:14px 0 0}
+.first-points{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.first-points>div{background:linear-gradient(135deg,#fff6f0,#f3f7f1);border:1px solid rgba(184,91,63,.14);border-radius:20px;padding:16px;text-align:center}
+.first-points strong{display:block;color:#6e3d2c;margin-bottom:5px}
+.first-points span{font-size:.88rem;color:#7a675c}
+@media(max-width:820px){.review-grid{grid-template-columns:1fr}.first-points{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.reviews-sec{padding:40px 0}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -1345,6 +1361,25 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
     <div class="wrap section-cta"><span>気になったら、まずは初回体験から。</span><a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a></div>
   </section>
 
+
+<section class="section reviews-sec" id="reviews">
+  <div class="wrap">
+    <p class="kicker">Customer voices</p>
+    <h2 class="title">陶板浴を体験した方の声。</h2>
+    <div class="review-grid">
+      <article class="review-card"><div class="stars">★★★★★</div><p>「初めての陶板浴、とても心地よかったです！」</p><span>27コスメ銀座・ホットペッパービューティーの口コミより</span><a href="https://beauty.hotpepper.jp/kr/slnH000311756/review/PN8.html" target="_blank" rel="noopener">口コミを見る</a></article>
+      <article class="review-card"><div class="stars">★★★★★</div><p>「陶板浴も気持ち良かったです。帰ってからもポカポカ持続しており、陶板浴の凄さを感じました。」</p><span>27コスメ銀座・ホットペッパービューティーの口コミより</span><a href="https://beauty.hotpepper.jp/kr/slnH000311756/review/PN8.html" target="_blank" rel="noopener">口コミを見る</a></article>
+      <article class="review-card"><div class="stars">★★★★★</div><p>「陶板浴回数券2回目購入し、使い終わり。今回は、ほかほか温まれました。気になる方は、試して欲しいな」</p><span>トリプルサンショップ京都店・ホットペッパービューティーの口コミより</span><a href="https://beauty.hotpepper.jp/kr/slnH000334598/review/PN2.html" target="_blank" rel="noopener">口コミを見る</a></article>
+    </div>
+    <p class="review-note">※口コミは個人の感想であり、感じ方には個人差があります。</p>
+    <div class="first-points">
+      <div><strong>着替え不要</strong><span>服のまま横になるだけ</span></div>
+      <div><strong>完全個室</strong><span>静かに自分の時間を</span></div>
+      <div><strong>雑誌をご用意</strong><span>スマホから離れてひと休み</span></div>
+      <div><strong>初回30分1,650円</strong><span>まずは気軽に体験を</span></div>
+    </div>
+  </div>
+</section>
 
 <section class="section shops-sec" id="shops">
   <div class="wrap">
