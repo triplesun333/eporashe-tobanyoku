@@ -877,7 +877,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
 .shop-grid{display:block}
 .shop-card{display:none}
 .shop-card.active{display:block;animation:qpanelIn .28s ease both}
-.store-price{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.store-price{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:18px 0}
 .store-price>div{background:linear-gradient(135deg,#fff6f0,#f3f7f1);border:1px solid rgba(184,91,63,.16);border-radius:18px;padding:16px}
 .store-price span{display:block;color:#7a675c;font-size:.88rem;margin-bottom:5px}
 .store-price strong{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:1.55rem;color:#6e3d2c}
@@ -941,7 +941,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
 @media(max-width:640px){.timeline-sec{padding:38px 0}.quiet-30{padding:28px 22px}}
 
 /* --- comparison illustration: no cropping --- */
-.compare-illus img{aspect-ratio:1200/675;object-fit:contain;background:#fffaf5}
+.compare-illus img{aspect-ratio:1400/657;object-fit:contain;background:#fffaf5}
 
 /* --- compact reservation section --- */
 .reserve-sec{padding:54px 0}
@@ -990,6 +990,14 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
 @media(min-width:721px) and (max-width:960px){
   .hero-copy{width:min(760px,88vw);margin:0 auto}
   .hero-photo{max-width:760px}
+}
+
+/* --- reservation step text never collapses --- */
+@media(min-width:721px){
+  .reserve-steps{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+  .reserve-step{display:block!important;grid-template-columns:none!important}
+  .reserve-illus{width:100%!important}
+  .reserve-step h3,.reserve-step p{word-break:normal;overflow-wrap:break-word}
 }
 </style>
 <script type="application/ld+json">
@@ -1341,7 +1349,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
         <h2 class="title">お風呂やサウナと、<br>どう違う？</h2>
         <p class="lead">どれが一番、ではありません。自分が心地よく続けられるものを選ぶことが大切です。</p>
         <figure class="illus-card compare-illus">
-          <img src="assets/illus_compare_warmth.webp?v=20261223realbed" alt="陶板浴、お風呂、サウナの温まり方を比べた水彩イラスト" loading="lazy">
+          <img src="assets/illus_compare_warmth.webp?v=20261223comparefull" alt="陶板浴、お風呂、サウナの温まり方を比べた水彩イラスト" loading="lazy">
           <figcaption class="compare-illus-labels"><span>陶板浴</span><span>お風呂</span><span>サウナ</span></figcaption>
         </figure>
       </div>
@@ -1408,11 +1416,11 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
       <button type="button" class="store-tab" data-store="2">大阪店</button>
       <button type="button" class="store-tab" data-store="3">京都店</button>
     </div>
-    <p class="store-price-note">選んだ店舗の料金と店舗情報を、下にまとめて表示します。回数券やキャンペーンは店舗により異なる場合があるため、予約時にご確認ください。</p>
+    <p class="store-price-note">選んだ店舗の料金と店舗情報を、下にまとめて表示します。キャンペーンなどは店舗により異なる場合があるため、予約時にご確認ください。</p>
     <div class="shop-grid">
       <div class="shop-card">
         <div class="area">Shinjuku</div>
-        <h3><span class="nowrap">トリプルサンショップ</span> <span class="nowrap">新宿店</span></h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div><div><span>回数券</span><strong>店舗へ確認</strong></div></div>
+        <h3><span class="nowrap">トリプルサンショップ</span> <span class="nowrap">新宿店</span></h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div></div>
         <dl>
           <dt>住所</dt><dd>〒160-0023 東京都新宿区西新宿7-1-7 新宿ダイカンプラザA館311</dd>
           <dt>アクセス</dt><dd>都営大江戸線 新宿西口駅 D5出口より徒歩1分</dd>
@@ -1423,7 +1431,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
       </div>
       <div class="shop-card">
         <div class="area">Ginza</div>
-        <h3>27コスメ銀座</h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div><div><span>回数券</span><strong>店舗へ確認</strong></div></div>
+        <h3>27コスメ銀座</h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div></div>
         <dl>
           <dt>住所</dt><dd>〒104-0061 東京都中央区銀座1-6-13 106GINZA BLDG 6F</dd>
           <dt>アクセス</dt><dd>東京メトロ有楽町線 銀座一丁目駅 5番出口より徒歩1分</dd>
@@ -1433,7 +1441,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
       </div>
       <div class="shop-card">
         <div class="area">Osaka</div>
-        <h3><span class="nowrap">トリプルサンショップ</span> <span class="nowrap">大阪店</span></h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div><div><span>回数券</span><strong>店舗へ確認</strong></div></div>
+        <h3><span class="nowrap">トリプルサンショップ</span> <span class="nowrap">大阪店</span></h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div></div>
         <dl>
           <dt>住所</dt><dd>〒542-0081 大阪市中央区南船場4-6-22 心斎橋MSビル402</dd>
           <dt>アクセス</dt><dd>御堂筋線 心斎橋駅 3番出口より徒歩3分</dd>
@@ -1444,7 +1452,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
       </div>
       <div class="shop-card">
         <div class="area">Kyoto</div>
-        <h3><span class="nowrap">トリプルサンショップ</span> <span class="nowrap">京都店</span></h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div><div><span>回数券</span><strong>店舗へ確認</strong></div></div>
+        <h3><span class="nowrap">トリプルサンショップ</span> <span class="nowrap">京都店</span></h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div></div>
         <dl>
           <dt>住所</dt><dd>〒600-8042 京都市下京区麸屋町通綾小路下る俵屋町296 アイカーサ麸屋町101</dd>
           <dt>営業時間</dt><dd>12:00〜20:00</dd>
