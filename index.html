@@ -842,6 +842,17 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
  .compare-row>div{padding:11px 5px;font-size:.74rem}
 }
 
+
+/* --- one-question-at-a-time pace check --- */
+#paceForm .qpanel{display:none}
+#paceForm .qpanel.active{display:block;animation:qpanelIn .28s ease both}
+@keyframes qpanelIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.diag-nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:18px}
+.diag-count{color:#8a7466;font-size:.9rem}
+.diag-back{border:1px solid rgba(184,91,63,.35);background:#fff;color:var(--terra);border-radius:999px;padding:10px 18px;font:inherit;cursor:pointer}
+.diag-back:disabled{opacity:.35;cursor:default}
+.diag-hint{text-align:center;color:#8a7466;font-size:.9rem;margin:14px 0 0}
+.result-back{margin-top:18px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -1167,10 +1178,12 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
         </div>
       </div>
 
-      <div class="diag-actions">
-        <button class="btn btn-primary" type="button" id="diagnoseBtn">私に合う通い方を見る</button>
-        <button class="btn btn-soft" type="reset" id="resetBtn">最初からやり直す</button>
+      <div class="diag-nav">
+        <button class="diag-back" type="button" id="prevQuestionBtn" disabled>← ひとつ前の質問に戻る</button>
+        <span class="diag-count" id="questionCount">1 / 5</span>
+        <button class="diag-back" type="reset" id="resetBtn">最初からやり直す</button>
       </div>
+      <p class="diag-hint">選ぶと、自動で次の質問に進みます。</p>
     </form>
 
     <div class="result" id="resultBox">
@@ -1184,6 +1197,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
         <a class="btn btn-primary" href="#shops">料金と店舗を見る</a>
         <a class="btn btn-primary" href="#reserve">初回体験の予約方法を見る</a>
       </div>
+      <button class="diag-back result-back" type="button" id="resultBackBtn">← ひとつ前の質問に戻る</button>
     </div>
   </div>
 </section>
@@ -1463,7 +1477,30 @@ function updateProgress() {
   for (let i=1;i<=5;i++) if (form.querySelector(`input[name="q${i}"]:checked`)) answered++;
   progressBar.style.width = (answered/5*100) + '%';
 }
-form.querySelectorAll('input').forEach(i => i.addEventListener('change', updateProgress));
+const qpanels=[...form.querySelectorAll('.qpanel')];
+const prevQuestionBtn=document.getElementById('prevQuestionBtn');
+const questionCount=document.getElementById('questionCount');
+let currentQuestion=0;
+function showQuestion(index, scroll=false){
+  currentQuestion=Math.max(0,Math.min(index,qpanels.length-1));
+  qpanels.forEach((panel,i)=>panel.classList.toggle('active',i===currentQuestion));
+  prevQuestionBtn.disabled=currentQuestion===0;
+  questionCount.textContent=(currentQuestion+1)+' / '+qpanels.length;
+  form.style.display='';
+  resultBox.classList.remove('show');
+  if(scroll) qpanels[currentQuestion].scrollIntoView({behavior:'smooth',block:'center'});
+}
+prevQuestionBtn.addEventListener('click',()=>showQuestion(currentQuestion-1,true));
+document.getElementById('resultBackBtn').addEventListener('click',()=>showQuestion(qpanels.length-1,true));
+form.querySelectorAll('input').forEach(input=>input.addEventListener('change',()=>{
+  updateProgress();
+  const panelIndex=qpanels.indexOf(input.closest('.qpanel'));
+  setTimeout(()=>{
+    if(panelIndex<qpanels.length-1) showQuestion(panelIndex+1,true);
+    else diagnose();
+  },260);
+}));
+showQuestion(0);
 
 const paceResults = {
   A: {
@@ -1510,7 +1547,7 @@ function timingSentence(v) {
   return '予定が読みにくいあなたは、“毎週○曜日”と決めるより、その週の予定が見えたら早めに休息枠を確保するのが続けやすそうです。';
 }
 
-document.getElementById('diagnoseBtn').addEventListener('click', () => {
+function diagnose(){
   const vals = {};
   for (let i=1;i<=5;i++) {
     const el = form.querySelector(`input[name="q${i}"]:checked`);
@@ -1547,14 +1584,15 @@ document.getElementById('diagnoseBtn').addEventListener('click', () => {
   document.getElementById('resultBody').textContent=r.body;
   document.getElementById('resultList').innerHTML=r.list.map(x=>`<li>${x}</li>`).join('');
   document.getElementById('resultNext').textContent=r.next + ' ※通い方はあくまで生活上の目安です。体調に不安がある場合は無理せず、必要に応じて医療機関へご相談ください。';
+  form.style.display='none';
   resultBox.classList.add('show');
   resultBox.scrollIntoView({behavior:'smooth',block:'center'});
-});
+}
 
 document.getElementById('resetBtn').addEventListener('click', () => {
   setTimeout(() => {
     progressBar.style.width='0%';
-    resultBox.classList.remove('show');
+    showQuestion(0);
   },0);
 });
 
