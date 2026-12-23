@@ -1009,6 +1009,19 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
 @media(max-width:960px){.compare-illus{margin-left:120px}}
 @media(max-width:720px){.compare-illus{margin-left:70px}}
 @media(max-width:420px){.compare-illus{margin-left:62px}}
+
+/* --- Japan map store selector --- */
+.japan-map{position:relative;max-width:860px;margin:22px auto 0;border:1px solid rgba(184,91,63,.18);border-radius:28px;overflow:hidden;background:#fffaf5;box-shadow:var(--shadow-soft)}
+.japan-map img{display:block;width:100%;height:auto}
+.japan-map p{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);margin:0;background:rgba(255,255,255,.9);border:1px solid rgba(184,91,63,.2);border-radius:999px;padding:8px 16px;font-weight:700;color:#6e3d2c;white-space:nowrap}
+.map-pin{position:absolute;transform:translate(-50%,-100%);border:0;background:transparent;cursor:pointer;padding:0;font:inherit}
+.map-pin::before{content:"";display:block;width:22px;height:22px;margin:0 auto;background:var(--terra);border:3px solid #fff;border-radius:50% 50% 50% 0;transform:rotate(-45deg);box-shadow:0 4px 12px rgba(110,61,44,.35)}
+.map-pin span{display:block;margin-top:5px;background:#fff;border:1px solid rgba(184,91,63,.3);border-radius:999px;padding:3px 10px;font-size:.82rem;font-weight:700;color:#6e3d2c;white-space:nowrap}
+.pin-shinjuku{left:60.5%;top:55%}.pin-ginza{left:64%;top:59%}
+.pin-osaka{left:45.5%;top:61%}.pin-kyoto{left:48.5%;top:57%}
+.map-back{margin:18px 0 0;border:1px solid rgba(184,91,63,.35);background:#fff;color:#6e3d2c;border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}
+.shop-grid.no-store{display:none!important}
+@media(max-width:640px){.japan-map p{font-size:.85rem;bottom:8px}.map-pin::before{width:17px;height:17px}.map-pin span{font-size:.72rem;padding:2px 7px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
@@ -1419,13 +1432,22 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
     <div class="shops-points"><span>着替え不要</span><span>完全個室</span><span>30分</span><span>店舗ごとに料金を表示</span></div>
     <h3 class="shops-sub">受けたい店舗を選ぶ<span>全国4店舗</span></h3>
     <div class="store-tabs" role="tablist" aria-label="店舗を選ぶ">
-      <button type="button" class="store-tab active" data-store="0">新宿店</button>
+      <button type="button" class="store-tab" data-store="0">新宿店</button>
       <button type="button" class="store-tab" data-store="1">銀座店</button>
       <button type="button" class="store-tab" data-store="2">大阪店</button>
       <button type="button" class="store-tab" data-store="3">京都店</button>
     </div>
-    <p class="store-price-note">選んだ店舗の料金と店舗情報を、下にまとめて表示します。キャンペーンなどは店舗により異なる場合があるため、予約時にご確認ください。</p>
-    <div class="shop-grid">
+    <p class="store-price-note">地図のピンか店舗名を選ぶと、その店舗の料金と店舗情報を詳しく表示します。キャンペーンなどは店舗により異なる場合があるため、予約時にご確認ください。</p>
+    <div class="japan-map" id="japanMap">
+      <img src="assets/japan_map.webp" alt="全国4店舗の位置を示す日本地図の水彩イラスト" loading="lazy">
+      <button type="button" class="map-pin pin-shinjuku" data-store="0"><span>新宿店</span></button>
+      <button type="button" class="map-pin pin-ginza" data-store="1"><span>銀座店</span></button>
+      <button type="button" class="map-pin pin-osaka" data-store="2"><span>大阪店</span></button>
+      <button type="button" class="map-pin pin-kyoto" data-store="3"><span>京都店</span></button>
+      <p>行きたい店舗のピンを選んでください。</p>
+    </div>
+    <button type="button" class="map-back" id="mapBack" hidden>← 日本地図に戻る</button>
+    <div class="shop-grid no-store" id="shopGrid">
       <div class="shop-card">
         <div class="area">Shinjuku</div>
         <h3><span class="nowrap">トリプルサンショップ</span> <span class="nowrap">新宿店</span></h3><div class="store-price"><div><span>初回体験（30分）</span><strong>1,650円<small>（税込）</small></strong></div><div><span>通常（30分）</span><strong>2,200円<small>（税込）</small></strong></div></div>
@@ -1489,7 +1511,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
     </div>
     <div class="home-card">
       <figure class="illus-card home-illus">
-        <img src="assets/illus_home_tilebed.webp?v=20261223fresh" alt="木枠と平らな陶板タイルの自宅用陶板浴を描いた水彩イラスト" loading="lazy">
+        <img src="assets/illus_home_tilebed.webp?v=20261223realbed" alt="木枠と平らな陶板タイルの自宅用陶板浴を描いた水彩イラスト" loading="lazy">
       </figure>
       <h3>店舗利用と自宅導入。<br>どちらが暮らしに合う？</h3>
       <p>頻度、生活リズム、使い方によって、合う選択は人それぞれ。まずは店舗で体験したうえで、気になる方はスタッフへご相談ください。</p>
@@ -1520,7 +1542,7 @@ h1,h2,h3,.quiet-quote{word-break:normal;overflow-wrap:anywhere;text-wrap:balance
         <p>店舗へのお電話、またはホットペッパービューティー（新宿店はLINE）からネット予約ができます。「陶板浴の初回体験」と希望の日時をお伝えください。</p>
       </div>
       <div class="reserve-step">
-        <img class="reserve-illus" src="assets/illus_reserve_visit.webp?v=20261223fresh" alt="陶板浴に横になる女性の水彩イラスト" loading="lazy">
+        <img class="reserve-illus" src="assets/illus_reserve_visit.webp?v=20261223realbed" alt="陶板浴に横になる女性の水彩イラスト" loading="lazy">
         <span class="n">03</span>
         <h3>当日、店舗へ</h3>
         <p>予約時間に店舗へお越しください。あとは横になって、静かに温まるだけです。</p>
@@ -1731,13 +1753,27 @@ document.getElementById('resetBtn').addEventListener('click', () => {
 // Store-first price selector
 (function(){
   const tabs=[...document.querySelectorAll('.store-tab')];
+  const pins=[...document.querySelectorAll('.map-pin')];
   const cards=[...document.querySelectorAll('.shop-card')];
+  const map=document.getElementById('japanMap');
+  const grid=document.getElementById('shopGrid');
+  const back=document.getElementById('mapBack');
   function selectStore(index){
     tabs.forEach((tab,i)=>tab.classList.toggle('active',i===index));
     cards.forEach((card,i)=>card.classList.toggle('active',i===index));
+    if(map) map.hidden=true;
+    if(grid) grid.classList.remove('no-store');
+    if(back) back.hidden=false;
   }
   tabs.forEach((tab,i)=>tab.addEventListener('click',()=>selectStore(i)));
-  if(cards.length) selectStore(0);
+  pins.forEach(pin=>pin.addEventListener('click',()=>selectStore(Number(pin.dataset.store))));
+  if(back) back.addEventListener('click',()=>{
+    tabs.forEach(tab=>tab.classList.remove('active'));
+    cards.forEach(card=>card.classList.remove('active'));
+    if(map) map.hidden=false;
+    if(grid) grid.classList.add('no-store');
+    back.hidden=true;
+  });
 })();
 
 // Scroll fade-in
